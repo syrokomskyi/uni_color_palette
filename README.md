@@ -176,6 +176,8 @@ Once you start using the **UniColorPalette**, it will become easy to choose the 
 
 - ZxSpectrum palette [1](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#Colour_palette)
 
+- CSS colors: keywords and extended. [1](https://w3.org/wiki/CSS/Properties/color/keywords)
+
 - [nice-color-palettes](https://github.com/Experience-Monks/nice-color-palettes) <- [colourlovers.com](https://colourlovers.com)
 - [r-color-palettes](https://github.com/EmilHvitfeldt/r-color-palettes)
 - [paletteer](https://github.com/EmilHvitfeldt/paletteer)
