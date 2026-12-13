@@ -406,7 +406,7 @@ packages:
   uni_color_model:
     dependency: transitive
     description:
-      path: "../../../uni_color_model"
+      path: "../../../uni-color-model"
       relative: true
     source: path
     version: "0.1.0"
