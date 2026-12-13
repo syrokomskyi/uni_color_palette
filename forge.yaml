@@ -3,7 +3,7 @@ business:
   schema: forge/managed-product@1
   role: managed-product
   mode: session
-  id: uni-color-palette
+  id: uni_color_palette
   profile: forge-shell
   businessRoot: C:\projects\dart-flutter
   generatedAt: 2026-12-13T16:39:10.255Z
