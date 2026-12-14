@@ -4,6 +4,7 @@ All notable changes to the project `UniColorPalette` will be documented in this 
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
 ## Unreleased
+- Deleted the vacuous palette test placeholder; the palette machinery coverage lives in `uni_color_model` (65/65 green).
 
 - Removed dead dart_code_metrics plugin configuration from example analysis options.
 
