@@ -172,10 +172,10 @@ packages:
     dependency: transitive
     description:
       name: uni_color_model
-      sha256: e5710243317fc80fcc8d07d09d05ca28d09ad6f3cf1bd29b18f9ed12346e66a0
+      sha256: "7474432204061e70a29a8b6f68493c248aba77da0bedc06dc29ff7fb90a4fd6f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   uni_color_palette:
     dependency: "direct main"
     description:
