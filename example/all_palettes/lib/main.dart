@@ -8,7 +8,7 @@ void main() => runApp(App(palette: zeplinPalette));
 class App extends StatelessWidget {
   const App({super.key, required this.palette});
 
-  final UniPalette<RgbInt8Color> palette;
+  final UniPalette<int> palette;
 
   @override
   Widget build(BuildContext context) => MaterialApp(
