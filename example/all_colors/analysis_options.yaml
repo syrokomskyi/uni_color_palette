@@ -5,8 +5,6 @@ analyzer:
     implicit-casts: false
     implicit-dynamic: false
 
-  plugins:
-    - dart_code_metrics
 
   exclude:
     - build/**
@@ -37,17 +35,3 @@ linter:
     - unnecessary_statements
     - use_super_parameters
 
-dart_code_metrics:
-  rules:
-    #- prefer-trailing-comma TODO(luan) this is broken on NS
-    - prefer-trailing-comma-for-collection
-    - no-equal-then-else
-    - no-object-declaration
-    - potential-null-dereference
-  metrics-exclude:
-    - test/**
-  metrics:
-    number-of-arguments: 8
-    number-of-methods: 32
-    source-lines-of-code: 200
-    cyclomatic-complexity: 36
