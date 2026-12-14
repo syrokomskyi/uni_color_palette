@@ -192,7 +192,7 @@ packages:
     source: hosted
     version: "2.4.4"
   wfile:
-    dependency: "direct overridden"
+    dependency: transitive
     description:
       name: wfile
       sha256: "864315e6dc10515ac8a06d8e2eea660f4be22e367ea2509d99e38be36ab4f31e"

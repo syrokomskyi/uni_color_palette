@@ -25,6 +25,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-
-dependency_overrides:
-  wfile: ^0.5.4
