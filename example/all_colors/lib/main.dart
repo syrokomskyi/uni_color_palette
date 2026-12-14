@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:uni_color_palette/uni_color_palette.dart';
 
 /// See also `example/main.dart` file with pure Dart SDK example.
@@ -106,7 +106,7 @@ class Glass extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = Color(color).withOpacity(1.0);
+    final c = Color(color).withValues(alpha: 1.0);
 
     final size = MediaQuery.of(context).size;
     final height = size.height / 12;
