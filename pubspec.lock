@@ -205,10 +205,10 @@ packages:
     dependency: transitive
     description:
       name: mime
-      sha256: "801fd0b26f14a4a58ccb09d5892c3fbdeff209594300a542492cf13fba9d247a"
+      sha256: bd47de35f07e27267e69c8c8b22edf9473bfee170a60d60fcc93730c5144b7f6
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.6"
+    version: "2.1.0"
   package_config:
     dependency: transitive
     description:
@@ -381,10 +381,10 @@ packages:
     dependency: "direct main"
     description:
       name: uni_color_model
-      sha256: "832b43a89ba14084acb654aac95875f0beacd6d6703eed2fe956ee45a2df335c"
+      sha256: "7474432204061e70a29a8b6f68493c248aba77da0bedc06dc29ff7fb90a4fd6f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.0"
+    version: "0.2.2"
   vector_math:
     dependency: transitive
     description:
@@ -445,18 +445,18 @@ packages:
     dependency: "direct overridden"
     description:
       name: wfile
-      sha256: bbc293bbbe4ef7d49895f1ccd71400322be60d42dc1a9e53da3274b3e3517f0a
+      sha256: "864315e6dc10515ac8a06d8e2eea660f4be22e367ea2509d99e38be36ab4f31e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.4"
+    version: "0.5.5"
   xml:
     dependency: transitive
     description:
       name: xml
-      sha256: "971043b3a0d3da28727e40ed3e0b5d18b742fa5a68665cca88e74b7876d5e025"
+      sha256: e50aca797a31e0cc84de6fad87088c28adc6ea9f0cc41528c4218024e2253f59
       url: "https://pub.dev"
     source: hosted
-    version: "6.6.1"
+    version: "7.2.0"
   yaml:
     dependency: transitive
     description:
