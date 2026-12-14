@@ -3,6 +3,10 @@
 All notable changes to the project `UniColorPalette` will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## Unreleased
+
+- Removed dead dart_code_metrics plugin configuration from example analysis options.
+
 ## 0.2.1
 
 - Fixed CI build.
