@@ -4,6 +4,14 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 ## Unreleased
 
+## 1.1.1
+
+### Changed
+
+- Rebuilt the README and supporting documentation through `dart_flutter_fresher` according to the Warpgogol documentation standard, including palette provenance, duplicate-name and licensing boundaries, a capability inventory, and package-specific agent prompts.
+- Corrected the pubspec description around the actual RGB palette-data scope.
+- Made the root example concise and deterministic: Zeplin palette count plus one exact named-color lookup.
+
 ## 1.1.0
 
 ### Changed

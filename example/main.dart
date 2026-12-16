@@ -2,14 +2,10 @@
 
 import 'package:uni_color_palette/uni_color_palette.dart';
 
-/// See also `example/all_palettes` forlder with Flutter SDK example
-/// that visualize a palette.
 void main() {
   final palette = zeplinPalette;
+  final color = palette['forrest green']! as RgbInt8Color;
 
-  print('I know ${palette.count} colors.');
-  print(palette['forrest green']);
-
-  final all = palette.list.map((c) => c.name).toList()..sort();
-  print('All colors from the palette:\n${all.join(', ')}');
+  print('${palette.name}: ${palette.count} colors');
+  print('forrest green #${color.rgbInt8StringIntHex}');
 }

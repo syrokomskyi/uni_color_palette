@@ -1,22 +1,19 @@
 # Example
 
-See also `all_palettes` forlder with Flutter example.
+This example demonstrates `uni_color_palette` in a single-file Dart program: lookup, count, and names from the Zeplin palette.
 
-## Getting Started
+## Prerequisites
 
-This is a starting point for the examples of this package.
+- A Dart SDK matching the package constraint in `pubspec.yaml`.
+- Package dependencies installed in the repository root.
 
-A few resources to get you started if this is your first project.
+## Run
 
-### Dart
+From the package repository root:
 
-- [Get the Dart SDK](https://dart.dev/get-dart)
-- [Online documentation](https://dart.dev/guides)
-- [Learn Dart in Y minutes](https://learnxinyminutes.com/docs/dart)
+```sh
+dart pub get
+dart run example/main.dart
+```
 
-### Flutter
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-- [Online documentation](https://flutter.dev/doc)
-- [The ultimate Flutter resources](https://github.com/yassine-bennkhay/Ultimate-Flutter-Resources)
+The directories `example/all_colors` and `example/all_palettes` contain Flutter demo applications that visualize the palette data. They are independent nested Flutter projects; run them from their own directories with `flutter pub get` and `flutter run`.

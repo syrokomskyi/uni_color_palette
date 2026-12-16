@@ -1,7 +1,6 @@
 name: uni_color_palette
 description: >-
-  The set of amazing color palettes with links to original sources:
-  Pantone, RAL, Zeplin, Commodore 64, etc.
+  Curated named color palettes for Dart, including Zeplin, Commodore 64, RAL, and Pantone-derived tables with source metadata.
 repository: https://github.com/syrokomskyi/uni_color_palette
 topics:
   - palette
@@ -15,7 +14,7 @@ topics:
 # You can calculate the number version code by this formula:
 #   code = m[A]jor * 100 * 100 + m[I]nor * 100 + [P]atch
 # Otherwise: +AAIIPP
-version: 1.1.0
+version: 1.1.1
 
 environment:
   sdk: ">=3.14.0 <4.0.0"
