@@ -1,38 +1,47 @@
 # Changelog
 
-All notable changes to the project `UniColorPalette` will be documented in this file.
-See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+All notable changes to this project are documented here. Entries are grouped by type; repetitive documentation, CI, and dependency-only maintenance is summarized.
 
 ## Unreleased
-- Deleted the vacuous palette test placeholder; the palette machinery coverage lives in `uni_color_model` (65/65 green).
 
-- Removed dead dart_code_metrics plugin configuration from example analysis options.
+## 1.0.0
+
+### Changed
+
+- Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
+- Mechanically advanced the example artifacts to 1.0.0 as part of the same fleet-wide reset.
+- Widened the `uni_color_model` constraint to accept both the previously published 0.x line and the 1.x stabilization line.
+- Corrected the fleet-internal dependency constraint form so package resolution reads it as a version constraint rather than a nested empty mapping.
+
+### CI/Infra
+
+- Deleted the vacuous palette placeholder test; palette machinery coverage lives in `uni_color_model`.
+- Removed dead `dart_code_metrics` plugin configuration from example analysis options.
 
 ## 0.2.1
 
-- Fixed CI build.
+### CI/Infra
+
+- Fixed the CI build.
 
 ## 0.2.0
 
-- Added name, license, and source to palettes.
+### Added
 
-- Extended a Dart example.
-- Added example `all_colors`.
-- Updated example `all_palettes`.
+- Added name, license, and source metadata to palettes.
+- Included raw palette data in `tool/data`.
+- Added and extended examples, including `all_colors` and `all_palettes`.
 
-- Added palettes and most of the colors from them in `README`.
-- Included screenshots for palettes in `README`.
-- Provided the project dependencies to `README`.
-- Noted a cover in `README`.
+### Changed
 
-- Included a raw data of palettes to the project. Look at folder `tool/data`.
+- Optimized palette representations and refactored after `uni_color_model` changes.
 
-- Optimized the palette representations.
+### Docs
 
-- Refactoring after changes [UniColorModel](https://github.com/signmotion/uni_color_model).
-
-- Added TODOs.
+- Documented palettes, colors, screenshots, dependencies, cover art, and project TODOs in README.
 
 ## 0.1.0
+
+### Added
 
 - Initial release.
