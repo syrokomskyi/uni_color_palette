@@ -165,10 +165,10 @@ packages:
     dependency: transitive
     description:
       name: json_dart
-      sha256: aff02bc96175b6d7be6f9e6d015ec14a158fe774f205d3d7546d557e8c6c05a3
+      sha256: ecf11fa598a2881ee863937f3f588d600f2b981cf79b8f4d56c147fbd826644a
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.5"
+    version: "1.0.0"
   lints:
     dependency: "direct dev"
     description:
@@ -381,10 +381,10 @@ packages:
     dependency: "direct main"
     description:
       name: uni_color_model
-      sha256: "7474432204061e70a29a8b6f68493c248aba77da0bedc06dc29ff7fb90a4fd6f"
+      sha256: "388bb24a28a2572950652c01dca24daf9031ef30ddffda0ac5a8e257b37eace1"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.2"
+    version: "1.0.0"
   vector_math:
     dependency: transitive
     description:
@@ -445,10 +445,10 @@ packages:
     dependency: transitive
     description:
       name: wfile
-      sha256: "864315e6dc10515ac8a06d8e2eea660f4be22e367ea2509d99e38be36ab4f31e"
+      sha256: "40304df1a213ecd70c42a9b6d146c8e608c22fe1a492df4ef99030f9be36082c"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.5"
+    version: "1.0.0"
   xml:
     dependency: transitive
     description:
