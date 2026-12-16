@@ -58,8 +58,9 @@ void main() {
             'venetian pink',
             'violet blue',
           };
-          final tolerated =
-              entry.key == 'ral' ? knownRalDuplicates : <String>{};
+          final tolerated = entry.key == 'ral'
+              ? knownRalDuplicates
+              : <String>{};
           expect(
             duplicates,
             tolerated,

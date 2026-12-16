@@ -6,7 +6,8 @@ typedef C = RgbInt8Color;
 final ralPalette = UniPalette(
   _ralColors,
   name: 'RAL',
-  license: 'RAL® and related trademarks are the property of'
+  license:
+      'RAL® and related trademarks are the property of'
       ' RAL gGmbH (https://ral-farben.de) (non-profit LLC) or'
       ' RAL Deutsches Institut für Gütesicherung und Kennzeichnung'
       ' e. V. (https://ral.de)',
@@ -26,26 +27,22 @@ final _ralColors = [
   C.rgbNames(0x8c, 0x8d, 0x8d, Names.rays(['en'], ['ash grey'])),
   C.rgbNames(0x9c, 0x9c, 0x9d, Names.rays(['en'], ['mortar grey'])),
   C.rgbNames(
-      0xa9,
-      0xaa,
-      0xaa,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xa9,
+    0xaa,
+    0xaa,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light grey',
         'світло-сірий',
         'lichtgrau',
         'gris clair',
         'gris luminoso',
         'grigio luce',
-        'lichtgrijs'
-      ])),
+        'lichtgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(0xb7, 0xb8, 0xb8, Names.rays(['en'], ['marble grey'])),
   C.rgbNames(0xc6, 0xc6, 0xc5, Names.rays(['en'], ['foggy grey'])),
   C.rgbNames(0xd3, 0xd4, 0xd2, Names.rays(['en'], ['shadow white'])),
@@ -88,7 +85,11 @@ final _ralColors = [
   C.rgbNames(0xb8, 0x78, 0x86, Names.rays(['en'], ['japanese coral'])),
   C.rgbNames(0xc0, 0x73, 0x84, Names.rays(['en'], ['rose red'])),
   C.rgbNames(
-      0xc6, 0x6e, 0x82, Names.rays(['en'], ['strawberry milkshake red'])),
+    0xc6,
+    0x6e,
+    0x82,
+    Names.rays(['en'], ['strawberry milkshake red']),
+  ),
   C.rgbNames(0xce, 0x69, 0x80, Names.rays(['en'], ['luminous pink'])),
   C.rgbNames(0xb9, 0xa4, 0xa7, Names.rays(['en'], ['pale mauve'])),
   C.rgbNames(0xbf, 0xa0, 0xa5, Names.rays(['en'], ['powder rose'])),
@@ -118,26 +119,22 @@ final _ralColors = [
   C.rgbNames(0x7a, 0x0b, 0x2d, Names.rays(['en'], ['sweet cherry red'])),
   C.rgbNames(0x64, 0x5b, 0x5b, Names.rays(['en'], ['greyish brown'])),
   C.rgbNames(
-      0x68,
-      0x57,
-      0x57,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x68,
+    0x57,
+    0x57,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'nut brown',
         'горіхово-коричневий',
         'nussbraun',
         'brun noisette',
         'pardo nuez',
         'marrone noce',
-        'notenbruin'
-      ])),
+        'notenbruin',
+      ],
+    ),
+  ),
   C.rgbNames(0x74, 0x51, 0x52, Names.rays(['en'], ['antique red'])),
   C.rgbNames(0x7f, 0x49, 0x4c, Names.rays(['en'], ['hermosa pink'])),
   C.rgbNames(0x89, 0x3e, 0x47, Names.rays(['en'], ['october red'])),
@@ -148,26 +145,22 @@ final _ralColors = [
   C.rgbNames(0x9a, 0x61, 0x63, Names.rays(['en'], ['venetian red'])),
   C.rgbNames(0xa4, 0x56, 0x5e, Names.rays(['en'], ['alsike clover red'])),
   C.rgbNames(
-      0xb1,
-      0x4b,
-      0x59,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb1,
+    0x4b,
+    0x59,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'flame red',
         'вогняно-червоний',
         'feuerrot',
         'rouge feu',
         'rojo vivo',
         'rosso fuoco',
-        'vuurrood'
-      ])),
+        'vuurrood',
+      ],
+    ),
+  ),
   C.rgbNames(0xbf, 0x43, 0x55, Names.rays(['en'], ['lingonberry red'])),
   C.rgbNames(0x94, 0x8b, 0x8b, Names.rays(['en'], ['globe thistle grey rose'])),
   C.rgbNames(0x9b, 0x88, 0x88, Names.rays(['en'], ['tin pink'])),
@@ -207,26 +200,22 @@ final _ralColors = [
   C.rgbNames(0x9a, 0x89, 0x86, Names.rays(['en'], ['storm red'])),
   C.rgbNames(0xa8, 0x83, 0x7e, Names.rays(['en'], ['desert red'])),
   C.rgbNames(
-      0xb7,
-      0x76,
-      0x74,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb7,
+    0x76,
+    0x74,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'antique pink',
         'антично-рожевий',
         'altrosa',
         'vieux rose',
         'rojo viejo',
         'rosa antico',
-        'oudroze'
-      ])),
+        'oudroze',
+      ],
+    ),
+  ),
   C.rgbNames(0xc1, 0x75, 0x6e, Names.rays(['en'], ['light tomato'])),
   C.rgbNames(0xcd, 0x6b, 0x65, Names.rays(['en'], ['calypso red'])),
   C.rgbNames(0xb6, 0xa3, 0xa0, Names.rays(['en'], ['florida grey'])),
@@ -251,26 +240,22 @@ final _ralColors = [
   C.rgbNames(0x67, 0x59, 0x52, Names.rays(['en'], ['somali brown'])),
   C.rgbNames(0x72, 0x55, 0x4a, Names.rays(['en'], ['vandyck brown'])),
   C.rgbNames(
-      0x7b,
-      0x4e,
-      0x3e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7b,
+    0x4e,
+    0x3e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'chestnut brown',
         'каштаново-коричневий',
         'kastanienbraun',
         'marron',
         'castaño',
         'marrone castagna',
-        'kastanjebruin'
-      ])),
+        'kastanjebruin',
+      ],
+    ),
+  ),
   C.rgbNames(0x85, 0x45, 0x32, Names.rays(['en'], ['brick red'])),
   C.rgbNames(0x8f, 0x41, 0x2a, Names.rays(['en'], ['henna red'])),
   C.rgbNames(0x96, 0x34, 0x1e, Names.rays(['en'], ['copper red'])),
@@ -415,7 +400,11 @@ final _ralColors = [
   C.rgbNames(0xb0, 0x89, 0x3b, Names.rays(['en'], ['mud yellow'])),
   C.rgbNames(0xb6, 0x86, 0x2a, Names.rays(['en'], ['mustard yellow'])),
   C.rgbNames(
-      0xbc, 0x83, 0x18, Names.rays(['en'], ['sea buckthorn yellow brown'])),
+    0xbc,
+    0x83,
+    0x18,
+    Names.rays(['en'], ['sea buckthorn yellow brown']),
+  ),
   C.rgbNames(0xbd, 0x82, 0x09, Names.rays(['en'], ['autumn leaf orange'])),
   C.rgbNames(0xaf, 0xa8, 0x97, Names.rays(['en'], ['ginger grey yellow'])),
   C.rgbNames(0xb9, 0xa7, 0x87, Names.rays(['en'], ['light ash brown'])),
@@ -590,7 +579,11 @@ final _ralColors = [
   C.rgbNames(0xb2, 0xaa, 0x85, Names.rays(['en'], ['barbados beige'])),
   C.rgbNames(0xb5, 0xa9, 0x76, Names.rays(['en'], ['rhubarb leaf green'])),
   C.rgbNames(
-      0xbb, 0xad, 0x65, Names.rays(['en'], ['hedgehog cactus yellow green'])),
+    0xbb,
+    0xad,
+    0x65,
+    Names.rays(['en'], ['hedgehog cactus yellow green']),
+  ),
   C.rgbNames(0xbd, 0xad, 0x55, Names.rays(['en'], ['gooseberry yellow'])),
   C.rgbNames(0xbe, 0xae, 0x41, Names.rays(['en'], ['bud green'])),
   C.rgbNames(0xc0, 0xaf, 0x29, Names.rays(['en'], ['catkin yellow'])),
@@ -628,26 +621,22 @@ final _ralColors = [
   C.rgbNames(0x7f, 0x7e, 0x24, Names.rays(['en'], ['artichoke green'])),
   C.rgbNames(0x93, 0x8f, 0x7f, Names.rays(['en'], ['pale green grey'])),
   C.rgbNames(
-      0x95,
-      0x90,
-      0x6f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x95,
+    0x90,
+    0x6f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pale green',
         'блідо-зелений',
         'blassgrün',
         'vert pâle',
         'verde pálido',
         'verde pallido',
-        'bleekgroen'
-      ])),
+        'bleekgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0x98, 0x91, 0x5d, Names.rays(['en'], ['cypress green'])),
   C.rgbNames(0x99, 0x92, 0x4e, Names.rays(['en'], ['grape green'])),
   C.rgbNames(0x9a, 0x95, 0x3d, Names.rays(['en'], ['gooseberry green'])),
@@ -698,7 +687,11 @@ final _ralColors = [
   C.rgbNames(0x90, 0x8f, 0x87, Names.rays(['en'], ['smoky grey green'])),
   C.rgbNames(0x8e, 0x8d, 0x7d, Names.rays(['en'], ['olivine grey'])),
   C.rgbNames(
-      0x93, 0x92, 0x6f, Names.rays(['en'], ['grey-headed woodpecker green'])),
+    0x93,
+    0x92,
+    0x6f,
+    Names.rays(['en'], ['grey-headed woodpecker green']),
+  ),
   C.rgbNames(0x93, 0x92, 0x5e, Names.rays(['en'], ['cardamom green'])),
   C.rgbNames(0x95, 0x93, 0x51, Names.rays(['en'], ['lettuce green'])),
   C.rgbNames(0x96, 0x96, 0x40, Names.rays(['en'], ['art nouveau green'])),
@@ -731,7 +724,11 @@ final _ralColors = [
   C.rgbNames(0xec, 0xe8, 0x88, Names.rays(['en'], ['spring yellow'])),
   C.rgbNames(0xed, 0xed, 0xe1, Names.rays(['en'], ['fog white'])),
   C.rgbNames(
-      0x30, 0x33, 0x24, Names.rays(['en'], ['metal construction green'])),
+    0x30,
+    0x33,
+    0x24,
+    Names.rays(['en'], ['metal construction green']),
+  ),
   C.rgbNames(0x46, 0x48, 0x3a, Names.rays(['en'], ['dark olive green'])),
   C.rgbNames(0x45, 0x4b, 0x2e, Names.rays(['en'], ['nori seaweed green'])),
   C.rgbNames(0x5d, 0x5f, 0x50, Names.rays(['en'], ['stump green'])),
@@ -821,7 +818,11 @@ final _ralColors = [
   C.rgbNames(0xcd, 0xd9, 0xb3, Names.rays(['en'], ['lake green'])),
   C.rgbNames(0xcb, 0xde, 0xa3, Names.rays(['en'], ['aqua green'])),
   C.rgbNames(
-      0xdf, 0xe2, 0xd7, Names.rays(['en'], ['lily of the valley white'])),
+    0xdf,
+    0xe2,
+    0xd7,
+    Names.rays(['en'], ['lily of the valley white']),
+  ),
   C.rgbNames(0xe2, 0xe7, 0xd2, Names.rays(['en'], ['pale pistachio'])),
   C.rgbNames(0xdc, 0xe8, 0xc1, Names.rays(['en'], ['kiwi sorbet green'])),
   C.rgbNames(0xd9, 0xec, 0xb1, Names.rays(['en'], ['ice-cold green'])),
@@ -851,26 +852,22 @@ final _ralColors = [
   C.rgbNames(0xc0, 0xc8, 0xb7, Names.rays(['en'], ['jade light green'])),
   C.rgbNames(0xba, 0xcc, 0xab, Names.rays(['en'], ['enamel green'])),
   C.rgbNames(
-      0xb5,
-      0xd0,
-      0x9e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb5,
+    0xd0,
+    0x9e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel green',
         'пастельно-зелений',
         'weißgrün',
         'vert blanc',
         'verde blanquecino',
         'verde biancastro',
-        'witgroen'
-      ])),
+        'witgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0xaf, 0xd4, 0x92, Names.rays(['en'], ['jasmine green'])),
   C.rgbNames(0xa9, 0xd6, 0x84, Names.rays(['en'], ['crystal green'])),
   C.rgbNames(0xcf, 0xd5, 0xcb, Names.rays(['en'], ['grape oil green'])),
@@ -971,26 +968,22 @@ final _ralColors = [
   C.rgbNames(0x41, 0x48, 0x44, Names.rays(['en'], ['rich olive'])),
   C.rgbNames(0x3d, 0x4a, 0x42, Names.rays(['en'], ['exclusive green'])),
   C.rgbNames(
-      0x37,
-      0x4a,
-      0x3f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x37,
+    0x4a,
+    0x3f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'leaf green',
         'листяно-зелений',
         'laubgrün',
         'vert feuillage',
         'verde hoja',
         'verde foglia',
-        'loofgroen'
-      ])),
+        'loofgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0x30, 0x4c, 0x3c, Names.rays(['en'], ['mountain mint'])),
   C.rgbNames(0x2d, 0x4e, 0x3a, Names.rays(['en'], ['order green'])),
   C.rgbNames(0x27, 0x50, 0x38, Names.rays(['en'], ['troll green'])),
@@ -1044,50 +1037,42 @@ final _ralColors = [
   C.rgbNames(0xbd, 0xc6, 0xc0, Names.rays(['en'], ['fog green'])),
   C.rgbNames(0xb6, 0xc9, 0xbe, Names.rays(['en'], ['matte jade green'])),
   C.rgbNames(
-      0xaf,
-      0xcc,
-      0xbb,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xaf,
+    0xcc,
+    0xbb,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sun yellow',
         'сонячно-жовтий',
         'sonnengelb',
         'jaune soleil',
         'amarillo sol',
         'giallo sole',
-        'zonnegeel'
-      ])),
+        'zonnegeel',
+      ],
+    ),
+  ),
   C.rgbNames(0xa9, 0xce, 0xb8, Names.rays(['en'], ['feather green'])),
   C.rgbNames(0xa5, 0xd0, 0xb7, Names.rays(['en'], ['menthol green'])),
   C.rgbNames(0xa1, 0xd4, 0xb5, Names.rays(['en'], ['silk green'])),
   C.rgbNames(
-      0xc9,
-      0xd3,
-      0xcc,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc9,
+    0xd3,
+    0xcc,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light green',
         'світло-зелений',
         'lichtgrün',
         'vert clair',
         'verde luminoso',
         'verde chiaro',
-        'lichtgroen'
-      ])),
+        'lichtgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0xc2, 0xd6, 0xc9, Names.rays(['en'], ['micaceous green'])),
   C.rgbNames(0xbe, 0xda, 0xc7, Names.rays(['en'], ['moonstone green'])),
   C.rgbNames(0xda, 0xe3, 0xdb, Names.rays(['en'], ['watercolour white'])),
@@ -1139,33 +1124,33 @@ final _ralColors = [
   C.rgbNames(0x87, 0xb6, 0xa2, Names.rays(['en'], ['orient mosaic green'])),
   C.rgbNames(0x7e, 0xb8, 0xa3, Names.rays(['en'], ['mint cold green'])),
   C.rgbNames(
-      0x77,
-      0xb8,
-      0x9f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x77,
+    0xb8,
+    0x9f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'emerald green',
         'ізумрудно-зелений',
         'smaragdgrün',
         'vert émeraude',
         'verde esmeralda',
         'verde smeraldo',
-        'smaragdgroen'
-      ])),
+        'smaragdgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0x70, 0xb9, 0x9e, Names.rays(['en'], ['expressionism green'])),
   C.rgbNames(0xb6, 0xca, 0xc2, Names.rays(['en'], ['fluorite blue'])),
   C.rgbNames(0xad, 0xcd, 0xc1, Names.rays(['en'], ['swimming pool green'])),
   C.rgbNames(0xa8, 0xd2, 0xc0, Names.rays(['en'], ['sky green'])),
   C.rgbNames(0x9f, 0xd1, 0xbe, Names.rays(['en'], ['larimar green'])),
   C.rgbNames(
-      0xc9, 0xd5, 0xd0, Names.rays(['en'], ['silicate light turquoise'])),
+    0xc9,
+    0xd5,
+    0xd0,
+    Names.rays(['en'], ['silicate light turquoise']),
+  ),
   C.rgbNames(0xc3, 0xd9, 0xcf, Names.rays(['en'], ['topaz green'])),
   C.rgbNames(0xbb, 0xdb, 0xcc, Names.rays(['en'], ['refrigerator green'])),
   C.rgbNames(0xb4, 0xdd, 0xcb, Names.rays(['en'], ['crystal glass green'])),
@@ -1185,32 +1170,32 @@ final _ralColors = [
   C.rgbNames(0x13, 0x50, 0x49, Names.rays(['en'], ['jungle green'])),
   C.rgbNames(0x56, 0x5f, 0x5d, Names.rays(['en'], ['earth green'])),
   C.rgbNames(
-      0x4e,
-      0x61,
-      0x5d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4e,
+    0x61,
+    0x5d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pine green',
         'сосновий зелений',
         'kieferngrün',
         'vert pin',
         'verde pino',
         'verde pino',
-        'pijnboomgroen'
-      ])),
+        'pijnboomgroen',
+      ],
+    ),
+  ),
   C.rgbNames(0x47, 0x63, 0x5d, Names.rays(['en'], ['forest greenery'])),
   C.rgbNames(0x40, 0x65, 0x5e, Names.rays(['en'], ['sea green'])),
   C.rgbNames(0x39, 0x66, 0x5e, Names.rays(['en'], ['eucalyptus green'])),
   C.rgbNames(0x2e, 0x67, 0x5f, Names.rays(['en'], ['fresh ivy green'])),
   C.rgbNames(
-      0x25, 0x66, 0x5d, Names.rays(['en'], ['chrysocolla medium green'])),
+    0x25,
+    0x66,
+    0x5d,
+    Names.rays(['en'], ['chrysocolla medium green']),
+  ),
   C.rgbNames(0x1c, 0x66, 0x5d, Names.rays(['en'], ['poster green'])),
   C.rgbNames(0x0e, 0x67, 0x5e, Names.rays(['en'], ['teal dark green'])),
   C.rgbNames(0x6f, 0x78, 0x77, Names.rays(['en'], ['dusk green'])),
@@ -1249,9 +1234,17 @@ final _ralColors = [
   C.rgbNames(0x97, 0xd6, 0xc8, Names.rays(['en'], ['tender turquoise'])),
   C.rgbNames(0xc8, 0xd4, 0xd1, Names.rays(['en'], ['sea haze grey'])),
   C.rgbNames(
-      0xc1, 0xd8, 0xd1, Names.rays(['en'], ['tierra del fuego sea green'])),
+    0xc1,
+    0xd8,
+    0xd1,
+    Names.rays(['en'], ['tierra del fuego sea green']),
+  ),
   C.rgbNames(
-      0xbb, 0xdc, 0xd2, Names.rays(['en'], ['pale mountain lake turquoise'])),
+    0xbb,
+    0xdc,
+    0xd2,
+    Names.rays(['en'], ['pale mountain lake turquoise']),
+  ),
   C.rgbNames(0xb0, 0xdd, 0xcf, Names.rays(['en'], ['coral green'])),
   C.rgbNames(0xda, 0xe5, 0xe1, Names.rays(['en'], ['transparent green'])),
   C.rgbNames(0xd2, 0xea, 0xe2, Names.rays(['en'], ['ice water green'])),
@@ -1312,7 +1305,11 @@ final _ralColors = [
   C.rgbNames(0x39, 0x4b, 0x4d, Names.rays(['en'], ['tree bark green'])),
   C.rgbNames(0x33, 0x4d, 0x50, Names.rays(['en'], ['hornblende green'])),
   C.rgbNames(
-      0x2b, 0x4e, 0x52, Names.rays(['en'], ['malachite blue turquoise'])),
+    0x2b,
+    0x4e,
+    0x52,
+    Names.rays(['en'], ['malachite blue turquoise']),
+  ),
   C.rgbNames(0x1c, 0x4c, 0x51, Names.rays(['en'], ['antique turquoise'])),
   C.rgbNames(0x0c, 0x4e, 0x56, Names.rays(['en'], ['wool turquoise'])),
   C.rgbNames(0x01, 0x4f, 0x5a, Names.rays(['en'], ['ice dark turquoise'])),
@@ -1482,33 +1479,33 @@ final _ralColors = [
   C.rgbNames(0x45, 0x93, 0xc4, Names.rays(['en'], ['alpine blue'])),
   C.rgbNames(0x9d, 0xae, 0xb9, Names.rays(['en'], ['ice gull grey blue'])),
   C.rgbNames(
-      0x92, 0xaf, 0xbe, Names.rays(['en'], ['thistleblossom soft blue'])),
+    0x92,
+    0xaf,
+    0xbe,
+    Names.rays(['en'], ['thistleblossom soft blue']),
+  ),
   C.rgbNames(0x89, 0xae, 0xc5, Names.rays(['en'], ['tennis blue'])),
   C.rgbNames(0x83, 0xaf, 0xcc, Names.rays(['en'], ['vintage blue'])),
   C.rgbNames(0x78, 0xb0, 0xd2, Names.rays(['en'], ['fitness blue'])),
   C.rgbNames(0xb7, 0xc9, 0xd4, Names.rays(['en'], ['pallid blue'])),
   C.rgbNames(0xad, 0xc7, 0xd7, Names.rays(['en'], ['alpine morning blue'])),
   C.rgbNames(
-      0xa6,
-      0xca,
-      0xe0,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xa6,
+    0xca,
+    0xe0,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light blue',
         'світло-синій',
         'lichtblau',
         'bleu clair',
         'azul luminoso',
         'blu luce',
-        'lichtblauw'
-      ])),
+        'lichtblauw',
+      ],
+    ),
+  ),
   C.rgbNames(0xcb, 0xd4, 0xdb, Names.rays(['en'], ['polar soft blue'])),
   C.rgbNames(0xc1, 0xd4, 0xe0, Names.rays(['en'], ['washing powder white'])),
   C.rgbNames(0xbb, 0xd6, 0xe7, Names.rays(['en'], ['himalaya white blue'])),
@@ -1602,7 +1599,11 @@ final _ralColors = [
   C.rgbNames(0xa9, 0xc3, 0xe4, Names.rays(['en'], ['velvet blue'])),
   C.rgbNames(0xca, 0xd0, 0xd8, Names.rays(['en'], ['white blue'])),
   C.rgbNames(
-      0xc4, 0xd1, 0xe2, Names.rays(['en'], ['washing powder soft blue'])),
+    0xc4,
+    0xd1,
+    0xe2,
+    Names.rays(['en'], ['washing powder soft blue']),
+  ),
   C.rgbNames(0xbf, 0xd3, 0xea, Names.rays(['en'], ['diamond soft blue'])),
   C.rgbNames(0xdb, 0xe1, 0xe8, Names.rays(['en'], ['ice white'])),
   C.rgbNames(0x2f, 0x34, 0x3a, Names.rays(['en'], ['blue-black'])),
@@ -1640,26 +1641,22 @@ final _ralColors = [
   C.rgbNames(0x76, 0x8e, 0xb7, Names.rays(['en'], ['lupine blue'])),
   C.rgbNames(0x70, 0x8e, 0xc0, Names.rays(['en'], ['blueberry soft blue'])),
   C.rgbNames(
-      0x67,
-      0x8d,
-      0xc8,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x67,
+    0x8d,
+    0xc8,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'brilliant blue',
         'брильянтово-синій',
         'brillantblau',
         'bleu brillant',
         'azul brillante',
         'blu brillante',
-        'briljantblauw'
-      ])),
+        'briljantblauw',
+      ],
+    ),
+  ),
   C.rgbNames(0xa6, 0xab, 0xb3, Names.rays(['en'], ['northern light grey'])),
   C.rgbNames(0xa1, 0xaa, 0xbb, Names.rays(['en'], ['petrel blue grey'])),
   C.rgbNames(0x9a, 0xa9, 0xc3, Names.rays(['en'], ['nordland light blue'])),
@@ -1754,7 +1751,11 @@ final _ralColors = [
   C.rgbNames(0x9e, 0xa4, 0xd3, Names.rays(['en'], ['aster flower blue'])),
   C.rgbNames(0xc4, 0xc5, 0xce, Names.rays(['en'], ['viola ice grey'])),
   C.rgbNames(
-      0xc1, 0xc2, 0xd5, Names.rays(['en'], ['hyacinth white soft blue'])),
+    0xc1,
+    0xc2,
+    0xd5,
+    Names.rays(['en'], ['hyacinth white soft blue']),
+  ),
   C.rgbNames(0xbb, 0xbf, 0xdc, Names.rays(['en'], ['violet scent soft blue'])),
   C.rgbNames(0xcf, 0xd1, 0xd8, Names.rays(['en'], ['pebble soft blue white'])),
   C.rgbNames(0xcb, 0xd0, 0xe1, Names.rays(['en'], ['jewellery white'])),
@@ -1781,26 +1782,22 @@ final _ralColors = [
   C.rgbNames(0x52, 0x4f, 0x8e, Names.rays(['en'], ['onion skin blue'])),
   C.rgbNames(0x50, 0x4f, 0x97, Names.rays(['en'], ['iris blue'])),
   C.rgbNames(
-      0x4c,
-      0x4e,
-      0x9e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4c,
+    0x4e,
+    0x9e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'violet blue',
         'синьо-фіолетовий',
         'violettblau',
         'bleu violet',
         'azul violeta',
         'blu violaceo',
-        'paarsblauw'
-      ])),
+        'paarsblauw',
+      ],
+    ),
+  ),
   C.rgbNames(0x72, 0x71, 0x84, Names.rays(['en'], ['ash mauve'])),
   C.rgbNames(0x71, 0x6f, 0x89, Names.rays(['en'], ['stormy mauve'])),
   C.rgbNames(0x70, 0x6c, 0x92, Names.rays(['en'], ['silk crepe mauve'])),
@@ -1816,7 +1813,11 @@ final _ralColors = [
   C.rgbNames(0x82, 0x80, 0xc3, Names.rays(['en'], ['true lavender'])),
   C.rgbNames(0xa7, 0xa5, 0xba, Names.rays(['en'], ['cream violet'])),
   C.rgbNames(
-      0xa6, 0xa2, 0xc2, Names.rays(['en'], ['wisteria light soft blue'])),
+    0xa6,
+    0xa2,
+    0xc2,
+    Names.rays(['en'], ['wisteria light soft blue']),
+  ),
   C.rgbNames(0xa4, 0xa1, 0xc9, Names.rays(['en'], ['blossom mauve'])),
   C.rgbNames(0xa2, 0x9e, 0xd1, Names.rays(['en'], ['sorbet ice mauve'])),
   C.rgbNames(0xc2, 0xc0, 0xd4, Names.rays(['en'], ['tulip soft blue'])),
@@ -2089,26 +2090,22 @@ final _ralColors = [
   C.rgbNames(0x9a, 0x88, 0x92, Names.rays(['en'], ['art nouveau violet'])),
   C.rgbNames(0xa0, 0x84, 0x92, Names.rays(['en'], ['mohair pink'])),
   C.rgbNames(
-      0xa8,
-      0x81,
-      0x95,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xa8,
+    0x81,
+    0x95,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'heather violet',
         'вересовий фіолетовий',
         'erikaviolett',
         'violet bruyère',
         'violeta érica',
         'viola erica',
-        'heidepaars'
-      ])),
+        'heidepaars',
+      ],
+    ),
+  ),
   C.rgbNames(0xae, 0x7c, 0x94, Names.rays(['en'], ['heather rose'])),
   C.rgbNames(0xb5, 0x79, 0x96, Names.rays(['en'], ['venetian pink'])),
   C.rgbNames(0xb9, 0x73, 0x96, Names.rays(['en'], ['dolomite red'])),
@@ -2123,26 +2120,22 @@ final _ralColors = [
   C.rgbNames(0xd2, 0xbd, 0xc6, Names.rays(['en'], ['magnolia white'])),
   C.rgbNames(0xd9, 0xba, 0xc7, Names.rays(['en'], ['spring pink'])),
   C.rgbNames(
-      0xe0,
-      0xb6,
-      0xcb,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe0,
+    0xb6,
+    0xcb,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light pink',
         'світло-рожевий',
         'hellrosa',
         'rose clair',
         'rosa claro',
         'rosa chiaro',
-        'lichtroze'
-      ])),
+        'lichtroze',
+      ],
+    ),
+  ),
   C.rgbNames(0xd8, 0xce, 0xd4, Names.rays(['en'], ['fairy white'])),
   C.rgbNames(0xe2, 0xcc, 0xd6, Names.rays(['en'], ['orchid rose'])),
   C.rgbNames(0xe8, 0xc8, 0xd6, Names.rays(['en'], ['pale pink'])),
@@ -2195,4434 +2188,3603 @@ final _ralColors = [
   C.rgbNames(0xf2, 0xda, 0xe0, Names.rays(['en'], ['cake frosting'])),
   C.rgbNames(0xf3, 0xe6, 0xe9, Names.rays(['en'], ['arrowhead white'])),
   C.rgbNames(
-      0xc5,
-      0xbb,
-      0x8a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc5,
+    0xbb,
+    0x8a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'green beige',
         'grünbeige',
         'beige vert',
         'beige verdoso',
         'beige verdastro',
-        'groenbeige'
-      ])),
+        'groenbeige',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc6,
-      0xb2,
-      0x86,
-      Names.rays(['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
-          ['beige', 'бежевий', 'beige', 'beige', 'beige', 'beige', 'beige'])),
+    0xc6,
+    0xb2,
+    0x86,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      ['beige', 'бежевий', 'beige', 'beige', 'beige', 'beige', 'beige'],
+    ),
+  ),
   C.rgbNames(
-      0xc7,
-      0xae,
-      0x72,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc7,
+    0xae,
+    0x72,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sand yellow',
         'пісочно-жовтий',
         'sandgelb',
         'jaune sable',
         'amarillo arena',
         'giallo sabbia',
-        'zandgeel'
-      ])),
+        'zandgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe6,
-      0xb0,
-      0x19,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe6,
+    0xb0,
+    0x19,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal yellow',
         'сигнально-жовтий',
         'signalgelb',
         'jaune de sécurité',
         'amarillo señales',
         'giallo segnale',
-        'signaalgeel'
-      ])),
+        'signaalgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd2,
-      0xa4,
-      0x0e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd2,
+    0xa4,
+    0x0e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'golden yellow',
         'золотисто-жовтий',
         'goldgelb',
         'jaune or',
         'amarillo oro',
         'giallo oro',
-        'goudgeel'
-      ])),
+        'goudgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xbc,
-      0x96,
-      0x11,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xbc,
+    0x96,
+    0x11,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'honey yellow',
         'медово-жовтий',
         'honiggelb',
         'jaune miel',
         'amarillo miel',
         'giallo miele',
-        'honinggeel'
-      ])),
+        'honinggeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcf,
-      0x98,
-      0x04,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcf,
+    0x98,
+    0x04,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'maize yellow',
         'кукурудзяно-жовтий',
         'maisgelb',
         'jaune maïs',
         'amarillo maiz',
         'giallo polenta',
-        'maisgeel'
-      ])),
+        'maisgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd4,
-      0x93,
-      0x00,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd4,
+    0x93,
+    0x00,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'daffodil yellow',
         'нарцисово-жовтий',
         'narzissengelb',
         'jaune narcisse',
         'amarillo narciso',
         'giallo narciso',
-        'narcissengeel'
-      ])),
+        'narcissengeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xa3,
-      0x84,
-      0x54,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xa3,
+    0x84,
+    0x54,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'brown beige',
         'коричнево-бежевий',
         'braunbeige',
         'beige brun',
         'beige pardo',
         'beige marrone',
-        'bruinbeige'
-      ])),
+        'bruinbeige',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcf,
-      0xb5,
-      0x39,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcf,
+    0xb5,
+    0x39,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'lemon yellow',
         'лимонно-жовтий',
         'zitronengelb',
         'jaune citron',
         'amarillo limón',
         'giallo limone',
-        'citroengeel'
-      ])),
+        'citroengeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xdf,
-      0xdb,
-      0xc7,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xdf,
+    0xdb,
+    0xc7,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'oyster white',
         'устрично-білий',
         'perlweiß',
         'blanc perlé',
         'blanco perla',
         'bianco perla',
-        'parelwit'
-      ])),
+        'parelwit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd4,
-      0xc7,
-      0x9c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd4,
+    0xc7,
+    0x9c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ivory',
         'слонова кістка',
         'elfenbein',
         'ivoire',
         'marfil',
         'avorio',
-        'ivoorkleurig'
-      ])),
+        'ivoorkleurig',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xde,
-      0xd3,
-      0xb6,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xde,
+    0xd3,
+    0xb6,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light ivory',
         'світла слонова кістка',
         'hellelfenbein',
         'ivoire clair',
         'marfil claro',
         'avorio chiaro',
-        'licht ivoorkleurig'
-      ])),
+        'licht ivoorkleurig',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe8,
-      0xe2,
-      0x53,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe8,
+    0xe2,
+    0x53,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sulfur yellow',
         'сірчано-жовтий',
         'schwefelgelb',
         'jaune soufre',
         'amarillo azufre',
         'giallo zolfo',
-        'zwavelgeel'
-      ])),
+        'zwavelgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe4,
-      0xaf,
-      0x56,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe4,
+    0xaf,
+    0x56,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'saffron yellow',
         'шафраново-жовтий',
         'safrangelb',
         'jaune safran',
         'amarillo azafrán',
         'giallo zafferano',
-        'saffraangeel'
-      ])),
+        'saffraangeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xeb,
-      0xd3,
-      0x46,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xeb,
+    0xd3,
+    0x46,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'zinc yellow',
         'цинково-жовтий',
         'zinkgelb',
         'jaune zinc',
         'amarillo de zinc',
         'giallo zinco',
-        'zinkgeel'
-      ])),
+        'zinkgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x9c,
-      0x91,
-      0x7b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x9c,
+    0x91,
+    0x7b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey beige',
         'сіро-бежевий',
         'graubeige',
         'beige gris',
         'beige agrisado',
         'beige grigiastro',
-        'grijsbeige'
-      ])),
+        'grijsbeige',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x99,
-      0x91,
-      0x67,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x99,
+    0x91,
+    0x67,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'olive yellow',
         'оливково-жовтий',
         'olivgelb',
         'jaune olive',
         'amarillo oliva',
         'giallo olivastro',
-        'olijfgeel'
-      ])),
+        'olijfgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe5,
-      0xc0,
-      0x00,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe5,
+    0xc0,
+    0x00,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'colza yellow',
         'рапсово-жовтий',
         'rapsgelb',
         'jaune colza',
         'amarillo colza',
         'giallo navone',
-        'koolzaadgeel'
-      ])),
+        'koolzaadgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe6,
-      0xbe,
-      0x05,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe6,
+    0xbe,
+    0x05,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic yellow',
         'жовтий колір руху',
         'verkehrsgelb',
         'jaune signalisation',
         'amarillo tráfico',
         'giallo traffico',
-        'verkeersgeel'
-      ])),
+        'verkeersgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xad,
-      0x94,
-      0x51,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xad,
+    0x94,
+    0x51,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ochre yellow',
         'жовта охра',
         'ockergelb',
         'jaune ocre',
         'amarillo ocre',
         'giallo ocra',
-        'okergeel'
-      ])),
+        'okergeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xff,
-      0xff,
-      0x00,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xff,
+    0xff,
+    0x00,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous yellow',
         'світловідбиваючий жовтий',
         'leuchtgelb',
         'jaune brillant',
         'amarillo brillante',
         'giallo brillante',
-        'briljantgeel'
-      ])),
+        'briljantgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x99,
-      0x84,
-      0x20,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x99,
+    0x84,
+    0x20,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'curry',
         'каррі',
         'currygelb',
         'jaune curry',
         'amarillo curry',
         'giallo curry',
-        'kerriegeel'
-      ])),
+        'kerriegeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xf2,
-      0xa5,
-      0x00,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xf2,
+    0xa5,
+    0x00,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'melon yellow',
         'диня жовта',
         'melonengelb',
         'jaune melon',
         'amarillo melón',
         'giallo melone',
-        'meloengeel'
-      ])),
+        'meloengeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcf,
-      0xa8,
-      0x1e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcf,
+    0xa8,
+    0x1e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'broom yellow',
         'жарновець жовтий',
         'ginstergelb',
         'jaune genêt',
         'amarillo retama',
         'giallo scopa',
-        'bremgeel'
-      ])),
+        'bremgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe4,
-      0xa0,
-      0x2d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe4,
+    0xa0,
+    0x2d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'dahlia yellow',
         'жоржина жовта',
         'dahliengelb',
         'jaune dahlia',
         'amarillo dalia',
         'giallo dahlien',
-        'dahliageel'
-      ])),
+        'dahliageel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd9,
-      0xa1,
-      0x56,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd9,
+    0xa1,
+    0x56,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel yellow',
         'пастельно-жовтий',
         'pastellgelb',
         'jaune pastel',
         'amarillo pastel',
         'giallo pastello',
-        'pastelgeel'
-      ])),
+        'pastelgeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x89,
-      0x82,
-      0x71,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x89,
+    0x82,
+    0x71,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl beige',
         'перлинно-бежевий',
         'perlbeige',
         'beige nacré',
         'beige perlado',
         'beige perlato',
-        'parelmoer grijs'
-      ])),
+        'parelmoer grijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x74,
-      0x63,
-      0x41,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x74,
+    0x63,
+    0x41,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl gold',
         'золотисто-перлинний',
         'perlgold',
         'or nacré',
         'oro perlado',
         'oro perlato',
-        'parelmoer goud'
-      ])),
+        'parelmoer goud',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xdb,
-      0x9a,
-      0x17,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xdb,
+    0x9a,
+    0x17,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sun yellow',
         'сонячно-жовтий',
         'sonnengelb',
         'jaune soleil',
         'amarillo sol',
         'giallo sole',
-        'zonnegeel'
-      ])),
+        'zonnegeel',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc7,
-      0x75,
-      0x0f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc7,
+    0x75,
+    0x0f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'yellow orange',
         'жовто-помаранчевий',
         'gelborange',
         'orangé jaune',
         'amarillo naranja',
         'arancio giallastro',
-        'geeloranje'
-      ])),
+        'geeloranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xa7,
-      0x4d,
-      0x23,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xa7,
+    0x4d,
+    0x23,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'red orange',
         'червоно-помаранчевий',
         'rotorange',
         'orangé rouge',
         'rojo anaranjado',
         'arancio rossastro',
-        'roodoranje'
-      ])),
+        'roodoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xac,
-      0x37,
-      0x21,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xac,
+    0x37,
+    0x21,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'vermilion',
         'яскраво-червоний',
         'blutorange',
         'orangé sang',
         'naranja sanguineo',
         'arancio sanguigno',
-        'vermiljoen'
-      ])),
+        'vermiljoen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe1,
-      0x7c,
-      0x30,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe1,
+    0x7c,
+    0x30,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel orange',
         'пастельно-помаранчевий',
         'pastellorange',
         'orangé pastel',
         'naranja pálido',
         'arancio pastello',
-        'pasteloranje'
-      ])),
+        'pasteloranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcc,
-      0x56,
-      0x08,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcc,
+    0x56,
+    0x08,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pure orange',
         'чисто-помаранчевий',
         'reinorange',
         'orangé pur',
         'naranja puro',
         'arancio puro',
-        'zuiver oranje'
-      ])),
+        'zuiver oranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xff,
-      0x46,
-      0x12,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xff,
+    0x46,
+    0x12,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous orange',
         'світловідбиваючий помаранчевий',
         'leuchtorange',
         'orangé brillant',
         'naranja brillante',
         'arancio brillante',
-        'briljantoranje'
-      ])),
+        'briljantoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xff,
-      0xad,
-      0x19,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xff,
+    0xad,
+    0x19,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous bright orange',
         'яскраво світловідбиваючий помаранчевий',
         'leuchthell orange',
         'orangé clair brillant',
         'naranja claro brillante',
         'arancio chiaro brillante',
-        'briljant lichtoranje'
-      ])),
+        'briljant lichtoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd6,
-      0x6c,
-      0x21,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd6,
+    0x6c,
+    0x21,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'bright red orange',
         'яскравий червоно-помаранчевий',
         'hellrotorange',
         'orangé rouge clair',
         'rojo claro anaranjado',
         'rosso arancio chiaro',
-        'licht roodoranje'
-      ])),
+        'licht roodoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc9,
-      0x56,
-      0x0d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc9,
+    0x56,
+    0x0d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic orange',
         'дорожній помаранчевий',
         'verkehrsorange',
         'orangé signalisation',
         'naranja tráfico',
         'arancio traffico',
-        'verkeersoranje'
-      ])),
+        'verkeersoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xbc,
-      0x60,
-      0x2d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xbc,
+    0x60,
+    0x2d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal orange',
         'сигнальний помаранчевий',
         'signalorange',
         'orangé de sécurité',
         'naranja señales',
         'arancio segnale',
-        'signaaloranje'
-      ])),
+        'signaaloranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcf,
-      0x74,
-      0x21,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcf,
+    0x74,
+    0x21,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'deep orange',
         'глибокий помаранчевий',
         'tieforange',
         'orangé foncé',
         'naranja intenso',
         'arancio profondo',
-        'dieporanje'
-      ])),
+        'dieporanje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc2,
-      0x67,
-      0x4f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc2,
+    0x67,
+    0x4f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'salmon orange',
         'лососевий помаранчевий',
         'lachsorange',
         'orangé saumon',
         'naranja salmón',
         'arancio salmone',
-        'zalmoranje'
-      ])),
+        'zalmoranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x82,
-      0x41,
-      0x28,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x82,
+    0x41,
+    0x28,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl orange',
         'перлинно-помаранчевий',
         'perlorange',
         'orangé nacré',
         'naranja perlado',
         'arancio perlato',
-        'parelmoer oranje'
-      ])),
+        'parelmoer oranje',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xdc,
-      0x5b,
-      0x00,
-      Names.rays(['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
-          ['ral orange', 'ral помаранчевий'])),
+    0xdc,
+    0x5b,
+    0x00,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      ['ral orange', 'ral помаранчевий'],
+    ),
+  ),
   C.rgbNames(
-      0x96,
-      0x2a,
-      0x27,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x96,
+    0x2a,
+    0x27,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'flame red',
         'вогняно-червоний',
         'feuerrot',
         'rouge feu',
         'rojo vivo',
         'rosso fuoco',
-        'vuurrood'
-      ])),
+        'vuurrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8f,
-      0x1e,
-      0x24,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8f,
+    0x1e,
+    0x24,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal red',
         'сигнально-червоний',
         'signalrot',
         'rouge de sécurité',
         'rojo señales',
         'rosso segnale',
-        'signaalrood'
-      ])),
+        'signaalrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8d,
-      0x1f,
-      0x24,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8d,
+    0x1f,
+    0x24,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'carmine red',
         'карміново-червоний',
         'karminrot',
         'rouge carmin',
         'rojo carmin',
         'rosso carminio',
-        'karmijnrood'
-      ])),
+        'karmijnrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7c,
-      0x0d,
-      0x24,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7c,
+    0x0d,
+    0x24,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ruby red',
         'рубіновий червоний',
         'rubinrot',
         'rouge rubis',
         'rojo rubí',
         'rosso rubino',
-        'robijnrood'
-      ])),
+        'robijnrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x65,
-      0x19,
-      0x27,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x65,
+    0x19,
+    0x27,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'purple red',
         'пурпурово-червоний',
         'purpurrot',
         'rouge pourpre',
         'rojo púrpura',
         'rosso porpora',
-        'purperrood'
-      ])),
+        'purperrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x56,
-      0x1e,
-      0x27,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x56,
+    0x1e,
+    0x27,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'wine red',
         'винно-червоний',
         'weinrot',
         'rouge vin',
         'rojo vino',
         'rosso vino',
-        'wijnrood'
-      ])),
+        'wijnrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3d,
-      0x23,
-      0x26,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3d,
+    0x23,
+    0x26,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black red',
         'чорно-червоний',
         'schwarzrot',
         'rouge noir',
         'rojo negruzco',
         'rosso nerastro',
-        'zwartrood'
-      ])),
+        'zwartrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x64,
-      0x37,
-      0x30,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x64,
+    0x37,
+    0x30,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'oxide red',
         'оксидний червоний',
         'oxidrot',
         'rouge oxyde',
         'rojo óxido',
         'rosso ossido',
-        'oxyderood'
-      ])),
+        'oxyderood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6e,
-      0x21,
-      0x24,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6e,
+    0x21,
+    0x24,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'brown red',
         'коричнево-червоний',
         'braunrot',
         'rouge brun',
         'rojo pardo',
         'rosso marrone',
-        'bruinrood'
-      ])),
+        'bruinrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb7,
-      0x85,
-      0x6e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb7,
+    0x85,
+    0x6e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'beige red',
         'бежево-червоний',
         'beigerot',
         'rouge beige',
         'rojo beige',
         'rosso beige',
-        'beigerood'
-      ])),
+        'beigerood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8a,
-      0x2f,
-      0x28,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8a,
+    0x2f,
+    0x28,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'tomato red',
         'помідорний червоний',
         'tomatenrot',
         'rouge tomate',
         'rojo tomate',
         'rosso pomodoro',
-        'tomaatrood'
-      ])),
+        'tomaatrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xbc,
-      0x6f,
-      0x72,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xbc,
+    0x6f,
+    0x72,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'antique pink',
         'антично-рожевий',
         'altrosa',
         'vieux rose',
         'rojo viejo',
         'rosa antico',
-        'oudroze'
-      ])),
+        'oudroze',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xcc,
-      0x9e,
-      0xa4,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xcc,
+    0x9e,
+    0xa4,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light pink',
         'світло-рожевий',
         'hellrosa',
         'rose clair',
         'rosa claro',
         'rosa chiaro',
-        'lichtroze'
-      ])),
+        'lichtroze',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x96,
-      0x3d,
-      0x2f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x96,
+    0x3d,
+    0x2f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'coral red',
         'кораловий червоний',
         'korallenrot',
         'rouge corail',
         'rojo coral',
         'rosso corallo',
-        'koraalrood'
-      ])),
+        'koraalrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb9,
-      0x53,
-      0x5b,
-      Names.rays(['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
-          ['rose', 'рожевий', 'rosé', 'rosé', 'rosa', 'rosato', 'bleekrood'])),
+    0xb9,
+    0x53,
+    0x5b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      ['rose', 'рожевий', 'rosé', 'rosé', 'rosa', 'rosato', 'bleekrood'],
+    ),
+  ),
   C.rgbNames(
-      0xb6,
-      0x3c,
-      0x49,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb6,
+    0x3c,
+    0x49,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'strawberry red',
         'полунично-червоний',
         'erdbeerrot',
         'rouge fraise',
         'rojo fresa',
         'rosso fragola',
-        'aardbeirood'
-      ])),
+        'aardbeirood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xab,
-      0x15,
-      0x19,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xab,
+    0x15,
+    0x19,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic red',
         'дорожній червоний',
         'verkehrsrot',
         'rouge signalisation',
         'rojo tráfico',
         'rosso traffico',
-        'verkeersrood'
-      ])),
+        'verkeersrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xbe,
-      0x69,
-      0x54,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xbe,
+    0x69,
+    0x54,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'salmon pink',
         'лососевий рожевий',
         'lachsrot',
         'rouge saumon',
         'rojo salmón',
         'rosso salmone',
-        'zalmrood'
-      ])),
+        'zalmrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xee,
-      0x17,
-      0x29,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xee,
+    0x17,
+    0x29,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous red',
         'світловідбиваючий червоний',
         'leuchtrot',
         'rouge brillant',
         'rojo brillante',
         'rosso brillante',
-        'briljantrood'
-      ])),
+        'briljantrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xf7,
-      0x10,
-      0x27,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xf7,
+    0x10,
+    0x27,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous bright red',
         'яскраво світловідбиваючий червоний',
         'leuchthellrot',
         'rouge clair brillant',
         'rojo claro brillante',
         'rosso chiaro brillante',
-        'briljant lichtrood'
-      ])),
+        'briljant lichtrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x9e,
-      0x1b,
-      0x3c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x9e,
+    0x1b,
+    0x3c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'raspberry red',
         'малиновий червоний',
         'himbeerrot',
         'rouge framboise',
         'rojo frambuesa',
         'rosso lampone',
-        'framboosrood'
-      ])),
+        'framboosrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb9,
-      0x27,
-      0x26,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb9,
+    0x27,
+    0x26,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pure red',
         'чисто-червоний',
         'reinrot',
         'rouge pu',
         'rojo puro ',
         'rosso puro',
-        'zuiver rood '
-      ])),
+        'zuiver rood ',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x97,
-      0x32,
-      0x38,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x97,
+    0x32,
+    0x38,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'orient red',
         'орієнт червоний',
         'orientrot',
         'rouge oriental',
         'rojo oriente',
         'rosso oriente',
-        'oriëntrood'
-      ])),
+        'oriëntrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x66,
-      0x19,
-      0x25,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x66,
+    0x19,
+    0x25,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl ruby red',
         'перлинно-рубіновий червоний',
         'perlrubinrot',
         'rouge rubis nacré',
         'rojo rubí perlado',
         'rosso rubino perlato',
-        'parelmoer donkerrood'
-      ])),
+        'parelmoer donkerrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x94,
-      0x35,
-      0x2d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x94,
+    0x35,
+    0x2d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl pink',
         'перлинно-рожевий',
         'perlrosa',
         'rose nacré',
         'rosa perlado',
         'rosa perlato',
-        'parelmoer lichtrood'
-      ])),
+        'parelmoer lichtrood',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7c,
-      0x5b,
-      0x80,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7c,
+    0x5b,
+    0x80,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'red lilac',
         'червоно-бузковий',
         'rotlila',
         'lilas rouge',
         'rojo lila',
         'lilla rossastro',
-        'roodlila'
-      ])),
+        'roodlila',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x82,
-      0x3a,
-      0x4b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x82,
+    0x3a,
+    0x4b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'red violet',
         'червоно-фіолетовий',
         'rotviolett',
         'violet rouge',
         'rojo violeta',
         'viola rossastro',
-        'roodpaars'
-      ])),
+        'roodpaars',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb6,
-      0x5a,
-      0x88,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb6,
+    0x5a,
+    0x88,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'heather violet',
         'вересовий фіолетовий',
         'erikaviolett',
         'violet bruyère',
         'violeta érica',
         'viola erica',
-        'heidepaars'
-      ])),
+        'heidepaars',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5f,
-      0x18,
-      0x37,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5f,
+    0x18,
+    0x37,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'claret violet',
         'бордово-фіолетовий',
         'bordeauxviolett',
         'violet bordeaux',
         'burdeos',
         'viola bordeaux',
-        'bordeuaxpaars'
-      ])),
+        'bordeuaxpaars',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x74,
-      0x63,
-      0x95,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x74,
+    0x63,
+    0x95,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'blue lilac',
         'синій бузковий колір',
         'blaulila',
         'lilas bleu',
         'lila azulado',
         'lilla bluastro',
-        'blauwlila'
-      ])),
+        'blauwlila',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x85,
-      0x2e,
-      0x6f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x85,
+    0x2e,
+    0x6f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic purple',
         'дорожній фіолетовий',
         'verkehrspurpur',
         'pourpre signalisation',
         'púrpurá tráfico',
         'porpora traffico',
-        'verkeerspurper'
-      ])),
+        'verkeerspurper',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x44,
-      0x26,
-      0x3c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x44,
+    0x26,
+    0x3c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'purple violet',
         'пурпурно фіолетовий',
         'purpurviolett',
         'violet pourpre',
         'violeta púrpura',
         'porpora violetto',
-        'purperviolet'
-      ])),
+        'purperviolet',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7c,
-      0x47,
-      0x7d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7c,
+    0x47,
+    0x7d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal violet',
         'сигнально-фіолетовий',
         'signalviolett',
         'violet de sécurité',
         'violeta señales',
         'violetto segnale',
-        'signaalviolet'
-      ])),
+        'signaalviolet',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x95,
-      0x83,
-      0x8f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x95,
+    0x83,
+    0x8f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel violet',
         'пастельно-фіолетовий',
         'pastellviolett',
         'violet pastel',
         'violeta pastel',
         'violetto pastello',
-        'pastelviolet'
-      ])),
+        'pastelviolet',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xac,
-      0x3b,
-      0x71,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xac,
+    0x3b,
+    0x71,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'telemagenta',
         'телемагента',
         'telemagenta',
         'telemagenta',
         'magenta tele',
         'tele magenta',
-        'telemagenta'
-      ])),
+        'telemagenta',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x68,
-      0x5c,
-      0x80,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x68,
+    0x5c,
+    0x80,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl violet',
         'перлинно-фіолетовий',
         'perlviolett',
         'violet nacré',
         'violeta perlado',
         'violetto perlato',
-        'parelmoer donkerviolet'
-      ])),
+        'parelmoer donkerviolet',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x67,
-      0x65,
-      0x7a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x67,
+    0x65,
+    0x7a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl blackberry',
         'ожинo-перламутровий',
         'perlbrombeer',
         'mûre nacré',
         'morado perlado',
         'mora perlato',
-        'parelmoer lichtviolet'
-      ])),
+        'parelmoer lichtviolet',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x35,
-      0x49,
-      0x6b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x35,
+    0x49,
+    0x6b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'violet blue',
         'синьо-фіолетовий',
         'violettblau',
         'bleu violet',
         'azul violeta',
         'blu violaceo',
-        'paarsblauw'
-      ])),
+        'paarsblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x29,
-      0x47,
-      0x63,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x29,
+    0x47,
+    0x63,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'green blue',
         'зелено-синій',
         'grünblau',
         'bleu vert',
         'azul verdoso',
         'blu verdastro',
-        'groenblauw'
-      ])),
+        'groenblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x19,
-      0x32,
-      0x78,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x19,
+    0x32,
+    0x78,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ultramarine blue',
         'ультрамариновий синій',
         'ultramarinblau',
         'bleu outremer',
         'azul ultramar',
         'blu oltremare',
-        'ultramarijn blauw'
-      ])),
+        'ultramarijn blauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x20,
-      0x31,
-      0x51,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x20,
+    0x31,
+    0x51,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sapphire blue',
         'сапфіровий синій',
         'saphirblau',
         'bleu saphir',
         'azul zafiro',
         'blu zaffiro',
-        'saffierblauw'
-      ])),
+        'saffierblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x1e,
-      0x22,
-      0x2c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x1e,
+    0x22,
+    0x2c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black blue',
         'чорно-синій',
         'schwarzblau',
         'bleu noir',
         'azul negruzco',
         'blu nerastro',
-        'zwartblauw'
-      ])),
+        'zwartblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x13,
-      0x4a,
-      0x85,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x13,
+    0x4a,
+    0x85,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal blue',
         'сигнальний синій',
         'signalblau',
         'bleu de sécurité',
         'azul señales',
         'blu segnale',
-        'signaalblauw'
-      ])),
+        'signaalblauw',
+      ],
+    ),
+  ),
   C.rgbNames(0x46, 0x65, 0x89, Names.rays(['en'], ['brillant blue'])),
   C.rgbNames(
-      0x2f,
-      0x3a,
-      0x44,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2f,
+    0x3a,
+    0x44,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey blue',
         'сіро-синій',
         'graublau',
         'bleu gris',
         'azul grisáceo',
         'blu grigiastro',
-        'grijsblauw'
-      ])),
+        'grijsblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x36,
-      0x58,
-      0x75,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x36,
+    0x58,
+    0x75,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'azure blue',
         'лазурно-синій',
         'azurblau',
         'bleu azur',
         'azul azur',
         'blu azzurro',
-        'azuurblauw'
-      ])),
+        'azuurblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x0e,
-      0x45,
-      0x7a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x0e,
+    0x45,
+    0x7a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'gentian blue',
         'генціаново-синій',
         'enzianblau',
         'bleu gentiane',
         'azul genciana',
         'blu genziana',
-        'gentiaanblauw'
-      ])),
+        'gentiaanblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x22,
-      0x2c,
-      0x3e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x22,
+    0x2c,
+    0x3e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'steel blue',
         'сталево-синій',
         'stahlblau',
         'bleu acier',
         'azul acero',
         'blu acciaio',
-        'staalblauw'
-      ])),
+        'staalblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x45,
-      0x7f,
-      0xb3,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x45,
+    0x7f,
+    0xb3,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light blue',
         'світло-синій',
         'lichtblau',
         'bleu clair',
         'azul luminoso',
         'blu luce',
-        'lichtblauw'
-      ])),
+        'lichtblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x21,
-      0x2f,
-      0x51,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x21,
+    0x2f,
+    0x51,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'cobalt blue',
         'кобальтово-синій',
         'kobaltblau',
         'bleu cobalt',
         'azul cobalto',
         'blu cobalto',
-        'kobaltblauw'
-      ])),
+        'kobaltblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x66,
-      0x76,
-      0x91,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x66,
+    0x76,
+    0x91,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pigeon blue',
         'голубино-синій',
         'taubenblau',
         'bleu pigeon',
         'azul colombino',
         'blu colomba',
-        'duifblauw'
-      ])),
+        'duifblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x31,
-      0x72,
-      0xad,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x31,
+    0x72,
+    0xad,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sky blue',
         'небесно-синій',
         'himmelblau',
         'bleu ciel',
         'azul celeste',
         'blu cielo',
-        'hemelsblauw'
-      ])),
+        'hemelsblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x0f,
-      0x51,
-      0x8a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x0f,
+    0x51,
+    0x8a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic blue',
         'дорожній синій',
         'verkehrsblau',
         'bleu signalisation',
         'azul tráfico',
         'blu traffico',
-        'verkeersblauw'
-      ])),
+        'verkeersblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x47,
-      0x84,
-      0x8d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x47,
+    0x84,
+    0x8d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'turquoise blue',
         'бірюзовий синій',
         'türkisblau',
         'bleu turquoise',
         'azul turquesa',
         'blu turchese',
-        'turkooisblauw'
-      ])),
+        'turkooisblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x26,
-      0x56,
-      0x82,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x26,
+    0x56,
+    0x82,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'capri blue',
         'капрі синій',
         'capriblau',
         'bleu capri',
         'azul capri',
         'blu capri',
-        'capriblauw'
-      ])),
+        'capriblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x11,
-      0x3e,
-      0x4d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x11,
+    0x3e,
+    0x4d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ocean blue',
         'cиній океан',
         'ozeanblau',
         'bleu océan',
         'azul oceano',
         'blu oceano',
-        'oceaanblauw'
-      ])),
+        'oceaanblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x21,
-      0x6d,
-      0x76,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x21,
+    0x6d,
+    0x76,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'water blue',
         'водна синь',
         'wasserblau',
         'bleu d’eau',
         'azul agua',
         'blu acqua',
-        'waterblauw'
-      ])),
+        'waterblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x28,
-      0x2c,
-      0x58,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x28,
+    0x2c,
+    0x58,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'night blue',
         'нічний синій',
         'nachtblau',
         'bleu nocturne',
         'azul noche',
         'blu notte',
-        'nachtblauw'
-      ])),
+        'nachtblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4d,
-      0x64,
-      0x8a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4d,
+    0x64,
+    0x8a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'distant blue',
         'далека синь',
         'fernblau',
         'bleu distant',
         'azul lejanía',
         'blu distante',
-        'verblauw'
-      ])),
+        'verblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6c,
-      0x8d,
-      0xaa,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6c,
+    0x8d,
+    0xaa,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel blue',
         'пастельно-синій',
         'pastellblau',
         'bleu pastel',
         'azul pastel',
         'blu pastello',
-        'pastelblauw'
-      ])),
+        'pastelblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3c,
-      0x63,
-      0x79,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3c,
+    0x63,
+    0x79,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl gentian blue',
         'перлинно-синій',
         'perlenzian',
         'gentiane nacré',
         'gencian perlado',
         'blu genziana perlato',
-        'parelmoer blauw'
-      ])),
+        'parelmoer blauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x1b,
-      0x2b,
-      0x4d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x1b,
+    0x2b,
+    0x4d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl night blue',
         'перлинно-синя ніч',
         'perlnachtblau',
         'bleu nuit nacré',
         'azul noche perlado',
         'blu notte perlato',
-        'parelmoer nachtblauw'
-      ])),
+        'parelmoer nachtblauw',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4a,
-      0x73,
-      0x63,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4a,
+    0x73,
+    0x63,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'patina green',
         'патиново-зелений',
         'patinagrün',
         'vert patine',
         'verde patina',
         'verde patina',
-        'patinagroen'
-      ])),
+        'patinagroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x40,
-      0x69,
-      0x3a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x40,
+    0x69,
+    0x3a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'emerald green',
         'ізумрудно-зелений',
         'smaragdgrün',
         'vert émeraude',
         'verde esmeralda',
         'verde smeraldo',
-        'smaragdgroen'
-      ])),
+        'smaragdgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3b,
-      0x5b,
-      0x2f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3b,
+    0x5b,
+    0x2f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'leaf green',
         'листяно-зелений',
         'laubgrün',
         'vert feuillage',
         'verde hoja',
         'verde foglia',
-        'loofgroen'
-      ])),
+        'loofgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4f,
-      0x55,
-      0x3e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4f,
+    0x55,
+    0x3e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'olive green',
         'оливково-зелений',
         'olivgrün',
         'vert olive',
         'verde oliva',
         'verde oliva',
-        'olijfgroen'
-      ])),
+        'olijfgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x21,
-      0x42,
-      0x45,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x21,
+    0x42,
+    0x45,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'blue green',
         'синьо-зелений',
         'blaugrün',
         'vert bleu',
         'verde azulado',
         'verde bluastro',
-        'blauwgroen'
-      ])),
+        'blauwgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x23,
-      0x42,
-      0x35,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x23,
+    0x42,
+    0x35,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'moss green',
         'мохово-зелений',
         'moosgrün',
         'vert mousse',
         'verde musgo',
         'verde muschio',
-        'mosgroen'
-      ])),
+        'mosgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3c,
-      0x3d,
-      0x32,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3c,
+    0x3d,
+    0x32,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey olive',
         'сіро-оливковий',
         'grauoliv',
         'olive gris',
         'oliva grisáceo',
         'oliva grigiastro',
-        'grijs olijfgroen'
-      ])),
+        'grijs olijfgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x2e,
-      0x35,
-      0x26,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2e,
+    0x35,
+    0x26,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'bottle green',
         'пляшково-зелений',
         'flaschengrün',
         'vert bouteille',
         'verde botella',
         'verde bottiglia',
-        'flessengroen'
-      ])),
+        'flessengroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x33,
-      0x33,
-      0x27,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x33,
+    0x33,
+    0x27,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'brown green',
         'коричнево-зелений',
         'braungrün',
         'vert brun',
         'verde parduzco',
         'verde brunastro',
-        'bruingroen'
-      ])),
+        'bruingroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x2a,
-      0x37,
-      0x2c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2a,
+    0x37,
+    0x2c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'fir green',
         'хвойно-зелений',
         'tannengrün',
         'vert sapin',
         'verde abeto',
         'verde abete',
-        'dennengroen'
-      ])),
+        'dennengroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4e,
-      0x6e,
-      0x39,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4e,
+    0x6e,
+    0x39,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grass green',
         'трав’яно-зелений',
         'grasgrün',
         'vert herbe',
         'verde hierba',
         'verde erba',
-        'grasgroen'
-      ])),
+        'grasgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6a,
-      0x7c,
-      0x5b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6a,
+    0x7c,
+    0x5b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'reseda green',
         'резедово зелений',
         'resedagrün',
         'vert réséda',
         'verde reseda',
         'verde reseda',
-        'resedagroen'
-      ])),
+        'resedagroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x2f,
-      0x3b,
-      0x39,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2f,
+    0x3b,
+    0x39,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black green',
         'чорно-зелений',
         'schwarzgrün',
         'vert noir',
         'verde negruzco',
         'verde nerastro',
-        'zwartgroen'
-      ])),
+        'zwartgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x77,
-      0x76,
-      0x59,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x77,
+    0x76,
+    0x59,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'reed green',
         'тростниково-зелений',
         'schilfgrün',
         'vert jonc',
         'verde caña',
         'verde canna',
-        'rietgroen'
-      ])),
+        'rietgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x45,
-      0x43,
-      0x39,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x45,
+    0x43,
+    0x39,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'yellow olive',
         'жовто-оливковий',
         'gelboliv',
         'olive jaune',
         'amarillo oliva',
         'oliva giallastro',
-        'geel olijfgroen'
-      ])),
+        'geel olijfgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3c,
-      0x3f,
-      0x38,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3c,
+    0x3f,
+    0x38,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black olive',
         'чорно-оливковий',
         'schwarzoliv',
         'olive noir',
         'oliva negruzco',
         'oliva nerastro',
-        'zwart olijfgroen'
-      ])),
+        'zwart olijfgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x25,
-      0x67,
-      0x53,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x25,
+    0x67,
+    0x53,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'turquoise green',
         'бірюзово-зелений',
         'türkisgrün',
         'vert turquoise',
         'verde turquesa',
         'verde turchese',
-        'turkooisgroen'
-      ])),
+        'turkooisgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5c,
-      0x81,
-      0x44,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5c,
+    0x81,
+    0x44,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'may green',
         'травнево-зелений',
         'maigrün',
         'vert mai',
         'verde mayo',
         'verde maggio',
-        'meigroen'
-      ])),
+        'meigroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x68,
-      0x9a,
-      0x45,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x68,
+    0x9a,
+    0x45,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'yellow green',
         'жовто-зелений',
         'gelbgrün',
         'vert jaune',
         'verde amarillento',
         'verde giallastro',
-        'geelgroen'
-      ])),
+        'geelgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb8,
-      0xcf,
-      0xad,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb8,
+    0xcf,
+    0xad,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel green',
         'пастельно-зелений',
         'weißgrün',
         'vert blanc',
         'verde blanquecino',
         'verde biancastro',
-        'witgroen'
-      ])),
+        'witgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3b,
-      0x46,
-      0x34,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3b,
+    0x46,
+    0x34,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'chrome green',
         'хромовий зелений',
         'chromoxidgrün',
         'vert oxyde chromique',
         'verde cromo',
         'verde cromo',
-        'chroomoxyde groen'
-      ])),
+        'chroomoxyde groen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x89,
-      0x9b,
-      0x79,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x89,
+    0x9b,
+    0x79,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pale green',
         'блідо-зелений',
         'blassgrün',
         'vert pâle',
         'verde pálido',
         'verde pallido',
-        'bleekgroen'
-      ])),
+        'bleekgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3b,
-      0x38,
-      0x2e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3b,
+    0x38,
+    0x2e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'olive drab',
         'braunoliv',
         'olive brun',
         'oliva parduzco',
         'oliva brunastro',
-        'bruin olijfgroen'
-      ])),
+        'bruin olijfgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3a,
-      0x82,
-      0x58,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3a,
+    0x82,
+    0x58,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic green',
         'дорожній зелений',
         'verkehrsgrün',
         'vert signalisation',
         'verde tráfico',
         'verde traffico',
-        'verkeersgroen'
-      ])),
+        'verkeersgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5d,
-      0x70,
-      0x3e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5d,
+    0x70,
+    0x3e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'fern green',
         'папоротево-зелений',
         'farngrün',
         'vert fougère',
         'verde helecho',
         'verde felce',
-        'varengroen'
-      ])),
+        'varengroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x0d,
-      0x59,
-      0x51,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x0d,
+    0x59,
+    0x51,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'opal green',
         'опаловий зелений',
         'opalgrün',
         'vert opale',
         'verde opalo',
         'verde opale',
-        'opaalgroen'
-      ])),
+        'opaalgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x88,
-      0xb5,
-      0xb3,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x88,
+    0xb5,
+    0xb3,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light green',
         'світло-зелений',
         'lichtgrün',
         'vert clair',
         'verde luminoso',
         'verde chiaro',
-        'lichtgroen'
-      ])),
+        'lichtgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3d,
-      0x55,
-      0x47,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3d,
+    0x55,
+    0x47,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pine green',
         'сосновий зелений',
         'kieferngrün',
         'vert pin',
         'verde pino',
         'verde pino',
-        'pijnboomgroen'
-      ])),
+        'pijnboomgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x22,
-      0x6c,
-      0x45,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x22,
+    0x6c,
+    0x45,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'mint green',
         'м\'ятно-зелений',
         'minzgrün',
         'vert menthe',
         'verde menta',
         'verde menta',
-        'mintgroen'
-      ])),
+        'mintgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x41,
-      0x7e,
-      0x57,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x41,
+    0x7e,
+    0x57,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal green',
         'сигнальний зелений',
         'signalgrün',
         'vert de sécurité',
         'verde señales',
         'verde segnale',
-        'signaalgroen'
-      ])),
+        'signaalgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x56,
-      0x84,
-      0x80,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x56,
+    0x84,
+    0x80,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'mint turquoise',
         'м\'ятно-бірюзовий',
         'minttürkis',
         'turquoise menthe',
         'turquesa menta',
         'turchese menta',
-        'mintturquoise'
-      ])),
+        'mintturquoise',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x86,
-      0xa9,
-      0xad,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x86,
+    0xa9,
+    0xad,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pastel turquoise',
         'пастельно-бірюзовий',
         'pastelltürkis',
         'turquoise pastel',
         'turquesa pastel',
         'turchese pastello',
-        'pastelturquoise'
-      ])),
+        'pastelturquoise',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x2e,
-      0x4f,
-      0x31,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2e,
+    0x4f,
+    0x31,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl green',
         'перлиново-зелений',
         'perlgrün',
         'vert nacré',
         'verde perlado',
         'verde perlato',
-        'parelmoer donkergroen'
-      ])),
+        'parelmoer donkergroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x27,
-      0x51,
-      0x4a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x27,
+    0x51,
+    0x4a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl opal green',
         'перлиновий опаловий зелений',
         'perlopalgrün',
         'vert opal nacré',
         'verde ópalo perlado',
         'verde opalo perlato',
-        'parelmoer lichtgroen'
-      ])),
+        'parelmoer lichtgroen',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3f,
-      0x8c,
-      0x3d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3f,
+    0x8c,
+    0x3d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pure green',
         'чисто-зелений',
         'reingrün',
         'vert pur',
         'verde puro ',
         'verde puro',
-        'zuiver groen '
-      ])),
+        'zuiver groen ',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x20,
-      0xa3,
-      0x39,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x20,
+    0xa3,
+    0x39,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'luminous green',
         'світловідбиваючий зелений',
         'leuchtgrün',
         'vert brillant',
         'verde brillante ',
         'verde brillante',
-        'briljantgroen '
-      ])),
+        'briljantgroen ',
+      ],
+    ),
+  ),
   C.rgbNames(0xab, 0xc2, 0x51, Names.rays(['en'], ['fibrous green'])),
   C.rgbNames(
-      0x7b,
-      0x85,
-      0x8d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7b,
+    0x85,
+    0x8d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'squirrel grey',
         'сіра білка',
         'fehgrau',
         'gris petit-gris',
         'gris ardilla',
         'grigio vaio',
-        'pelsgrijs'
-      ])),
+        'pelsgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8b,
-      0x94,
-      0x9b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8b,
+    0x94,
+    0x9b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'silver grey',
         'сріблясто-сірий',
         'silbergrau',
         'gris argent',
         'gris plata',
         'grigio argento',
-        'zilvergrijs'
-      ])),
+        'zilvergrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7d,
-      0x79,
-      0x65,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7d,
+    0x79,
+    0x65,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'olive grey',
         'оливково-сірий',
         'olivgrau',
         'gris olive',
         'gris oliva',
         'grigio olivastro',
-        'olijfgrijs'
-      ])),
+        'olijfgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x76,
-      0x77,
-      0x6a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x76,
+    0x77,
+    0x6a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'moss grey',
         'мохово-сірий',
         'moosgrau',
         'gris mousse',
         'gris musgo',
         'grigio muschio',
-        'mosgrijs'
-      ])),
+        'mosgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x96,
-      0x97,
-      0x99,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x96,
+    0x97,
+    0x99,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal grey',
         'сигнальний сірий',
         'signalgrau',
         'gris de sécurité',
         'gris señales',
         'grigio segnale',
-        'signaalgrijs'
-      ])),
+        'signaalgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x69,
-      0x6d,
-      0x6b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x69,
+    0x6d,
+    0x6b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'mouse grey',
         'мишино-сірий',
         'mausgrau',
         'gris souris',
         'gris ratón',
         'grigio topo',
-        'muisgrijs'
-      ])),
+        'muisgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x71,
-      0x6c,
-      0x60,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x71,
+    0x6c,
+    0x60,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'beige grey',
         'бежево-сірий',
         'beigegrau',
         'gris beige',
         'gris beige',
         'grigio beige',
-        'beigegrijs'
-      ])),
+        'beigegrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6c,
-      0x60,
-      0x40,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6c,
+    0x60,
+    0x40,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'khaki grey',
         'хакі сірий',
         'khakigrau',
         'gris kaki',
         'gris caqui',
         'grigio kaki',
-        'kakigrijs'
-      ])),
+        'kakigrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5b,
-      0x60,
-      0x58,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5b,
+    0x60,
+    0x58,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'green grey',
         'зелено-сірий',
         'grüngrau',
         'gris vert',
         'gris verdoso',
         'grigio verdastro',
-        'groengrijs'
-      ])),
+        'groengrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x57,
-      0x5b,
-      0x57,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x57,
+    0x5b,
+    0x57,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'tarpaulin grey',
         'брезентово-сірий',
         'zeltgrau',
         'gris tente',
         'gris lona',
         'grigio tenda',
-        'zeildoekgrijs'
-      ])),
+        'zeildoekgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x53,
-      0x5a,
-      0x5e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x53,
+    0x5a,
+    0x5e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'iron grey',
         'залізно-сірий',
         'eisengrau',
         'gris fer',
         'gris hierro',
         'grigio ferro',
-        'ijzergrijs'
-      ])),
+        'ijzergrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x59,
-      0x5e,
-      0x60,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x59,
+    0x5e,
+    0x60,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'basalt grey',
         'базальтово-сірий',
         'basaltgrau',
         'gris basalte',
         'gris basalto',
         'grigio basalto',
-        'bazaltgrijs'
-      ])),
+        'bazaltgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x54,
-      0x51,
-      0x46,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x54,
+    0x51,
+    0x46,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'brown grey',
         'коричнево-сірий',
         'braungrau',
         'gris brun',
         'gris parduzco',
         'grigio brunastro',
-        'bruingrijs'
-      ])),
+        'bruingrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x51,
-      0x53,
-      0x5a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x51,
+    0x53,
+    0x5a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'slate grey',
         'сланцево-сірий',
         'schiefergrau',
         'gris ardoise',
         'gris pizarra',
         'grigio ardesia',
-        'leigrijs'
-      ])),
+        'leigrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3b,
-      0x40,
-      0x44,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3b,
+    0x40,
+    0x44,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'anthracite grey',
         'антрацитово-сірий',
         'anthrazitgrau',
         'gris anthracite',
         'gris antracita',
         'grigio antracite',
-        'antracietgrijs'
-      ])),
+        'antracietgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x32,
-      0x35,
-      0x37,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x32,
+    0x35,
+    0x37,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black grey',
         'чорно-сірий',
         'schwarzgrau',
         'gris noir',
         'gris negruzco',
         'grigio nerastro',
-        'zwartgrijs'
-      ])),
+        'zwartgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4c,
-      0x4c,
-      0x47,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4c,
+    0x4c,
+    0x47,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'umbra grey',
         'умбровий сірий',
         'umbragrau',
         'gris terre d’ombre',
         'gris sombra',
         'grigio ombra',
-        'ombergrijs'
-      ])),
+        'ombergrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7d,
-      0x7f,
-      0x76,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7d,
+    0x7f,
+    0x76,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'concrete grey',
         'бетонно-сірий',
         'betongrau',
         'gris béton',
         'gris hormigón',
         'grigio calcestruzzo',
-        'betongrijs'
-      ])),
+        'betongrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x45,
-      0x49,
-      0x4e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x45,
+    0x49,
+    0x4e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'graphite grey',
         'графітово-сірий',
         'graphitgrau',
         'gris graphite',
         'gris grafita',
         'grigio grafite',
-        'grafietgrijs'
-      ])),
+        'grafietgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x39,
-      0x43,
-      0x45,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x39,
+    0x43,
+    0x45,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'granite grey',
         'гранітно-сірий',
         'granitgrau',
         'gris granit',
         'gris granito',
         'grigio granito',
-        'granietgrijs'
-      ])),
+        'granietgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8c,
-      0x8c,
-      0x83,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8c,
+    0x8c,
+    0x83,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'stone grey',
         'кам’яно-сірий',
         'steingrau',
         'gris pierre',
         'gris piedra',
         'grigio pietra',
-        'steengrijs'
-      ])),
+        'steengrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5d,
-      0x67,
-      0x6d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5d,
+    0x67,
+    0x6d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'blue grey',
         'сіро-синій',
         'blaugrau',
         'gris bleu',
         'gris azulado',
         'grigio bluastro',
-        'blauwgrijs'
-      ])),
+        'blauwgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb1,
-      0xb1,
-      0xa1,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb1,
+    0xb1,
+    0xa1,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pebble grey',
         'гальково-сірий',
         'kieselgrau',
         'gris silex',
         'gris guijarro',
         'grigio ghiaia',
-        'kiezelgrijs'
-      ])),
+        'kiezelgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7c,
-      0x82,
-      0x73,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7c,
+    0x82,
+    0x73,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'cement grey',
         'цементно-сірий',
         'zementgrau',
         'gris ciment',
         'gris cemento',
         'grigio cemento',
-        'cementgrijs'
-      ])),
+        'cementgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8c,
-      0x88,
-      0x70,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8c,
+    0x88,
+    0x70,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'yellow grey',
         'жовто-сірий',
         'gelbgrau',
         'gris jaune',
         'gris amarillento',
         'grigio giallastro',
-        'geelgrijs'
-      ])),
+        'geelgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc2,
-      0xc6,
-      0xc3,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc2,
+    0xc6,
+    0xc3,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'light grey',
         'світло-сірий',
         'lichtgrau',
         'gris clair',
         'gris luminoso',
         'grigio luce',
-        'lichtgrijs'
-      ])),
+        'lichtgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x94,
-      0x92,
-      0x92,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x94,
+    0x92,
+    0x92,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'platinum grey',
         'платиново-сірий',
         'platingrau',
         'gris platine',
         'gris platino',
         'grigio platino',
-        'platinagrijs'
-      ])),
+        'platinagrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x79,
-      0x7b,
-      0x7b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x79,
+    0x7b,
+    0x7b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'dusty grey',
         'пильно-сірий',
         'staubgrau',
         'gris poussière',
         'gris polvo',
         'grigio polvere',
-        'stofgrijs'
-      ])),
+        'stofgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xad,
-      0xb0,
-      0xa9,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xad,
+    0xb0,
+    0xa9,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'agate grey',
         'агатовий сірий',
         'achatgrau',
         'gris agate',
         'gris ágata',
         'grigio agata',
-        'agaatgrijs'
-      ])),
+        'agaatgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x68,
-      0x67,
-      0x5f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x68,
+    0x67,
+    0x5f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'quartz grey',
         'кварцовий сірий',
         'quarzgrau',
         'gris quartz',
         'gris cuarzo',
         'grigio quarzo',
-        'kwartsgrijs'
-      ])),
+        'kwartsgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x96,
-      0x9c,
-      0xa1,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x96,
+    0x9c,
+    0xa1,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'window grey',
         'віконно-сірий',
         'fenstergrau',
         'gris fenêtre',
         'gris ventana',
         'grigio finestra',
-        'venstergrijs'
-      ])),
+        'venstergrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8c,
-      0x91,
-      0x90,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8c,
+    0x91,
+    0x90,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic grey a',
         'дорожній сірий a',
         'verkehrsgrau a',
         'gris signalisation a',
         'gris tráfico a',
         'grigio traffico a',
-        'verkeersgrijs a'
-      ])),
+        'verkeersgrijs a',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4f,
-      0x53,
-      0x52,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4f,
+    0x53,
+    0x52,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic grey b',
         'дорожній сірий b',
         'verkehrsgrau b',
         'gris signalisation b',
         'gris tráfico b',
         'grigio traffico b',
-        'verkeersgrijs b'
-      ])),
+        'verkeersgrijs b',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xb3,
-      0xb2,
-      0xa9,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xb3,
+    0xb2,
+    0xa9,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'silk grey',
         'шовковий сірий',
         'seidengrau',
         'gris soie',
         'gris seda',
         'grigio seta',
-        'zijdegrijs'
-      ])),
+        'zijdegrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8c,
-      0x90,
-      0x94,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8c,
+    0x90,
+    0x94,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'telegrey 1',
         'телесірий 1',
         'telegrau 1',
         'telegris 1',
         'gris tele 1',
         'grigio tele 1',
-        'telegrijs 1'
-      ])),
+        'telegrijs 1',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7c,
-      0x82,
-      0x87,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7c,
+    0x82,
+    0x87,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'telegrey 2',
         'телесірий 2',
         'telegrau 2',
         'telegris 2',
         'gris tele 2',
         'grigio tele 2',
-        'telegrijs 2'
-      ])),
+        'telegrijs 2',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc5,
-      0xc5,
-      0xc5,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc5,
+    0xc5,
+    0xc5,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'telegrey 4',
         'телесірий 4',
         'telegrau 4',
         'telegris 4',
         'gris tele 4',
         'grigio tele 4',
-        'telegrijs 4'
-      ])),
+        'telegrijs 4',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x7a,
-      0x78,
-      0x71,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x7a,
+    0x78,
+    0x71,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl mouse grey',
         'перламутрово-мишачий сірий',
         'perlmausgrau',
         'gris souris nacré',
         'gris musgo perlado',
         'grigio topo perlato',
-        'parelmoer muisgrijs'
-      ])),
+        'parelmoer muisgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x81,
-      0x6d,
-      0x44,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x81,
+    0x6d,
+    0x44,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'green brown',
         'зелено-коричневий',
         'grünbraun',
         'brun vert',
         'pardo verdoso',
         'marrone verdastro',
-        'groenbruin'
-      ])),
+        'groenbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x8f,
-      0x68,
-      0x33,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x8f,
+    0x68,
+    0x33,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'ochre brown',
         'охрово-коричневий',
         'ockerbraun',
         'brun terre de sienne',
         'pardo ocre',
         'marrone ocra',
-        'okerbruin'
-      ])),
+        'okerbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x70,
-      0x4f,
-      0x40,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x70,
+    0x4f,
+    0x40,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal brown',
         'сигнальний коричневий',
         'signalbraun',
         'brun de sécurité',
         'marrón señales',
         'marrone segnale',
-        'signaalbruin'
-      ])),
+        'signaalbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x74,
-      0x50,
-      0x2f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x74,
+    0x50,
+    0x2f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'clay brown',
         'глиняний коричневий',
         'lehmbraun',
         'brun argile',
         'pardo arcilla',
         'marrone fango',
-        'leembruin'
-      ])),
+        'leembruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x81,
-      0x4d,
-      0x37,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x81,
+    0x4d,
+    0x37,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'copper brown',
         'мідний коричневий',
         'kupferbraun',
         'brun cuivré',
         'pardo cobre',
         'marrone rame',
-        'koperbruin'
-      ])),
+        'koperbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x67,
-      0x49,
-      0x2f,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x67,
+    0x49,
+    0x2f,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'fawn brown',
         'сірувато-коричневий',
         'rehbraun',
         'brun fauve',
         'pardo corzo',
         'marrone capriolo',
-        'reebruin'
-      ])),
+        'reebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x69,
-      0x4f,
-      0x2b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x69,
+    0x4f,
+    0x2b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'olive brown',
         'оливково-коричневий',
         'olivbraun',
         'brun olive',
         'pardo oliva',
         'marrone oliva',
-        'olijfbruin'
-      ])),
+        'olijfbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x53,
-      0x3a,
-      0x29,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x53,
+    0x3a,
+    0x29,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'nut brown',
         'горіхово-коричневий',
         'nussbraun',
         'brun noisette',
         'pardo nuez',
         'marrone noce',
-        'notenbruin'
-      ])),
+        'notenbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x5c,
-      0x31,
-      0x28,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x5c,
+    0x31,
+    0x28,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'red brown',
         'червоно-коричневий',
         'rotbraun',
         'brun rouge',
         'pardo rojo',
         'marrone rossiccio',
-        'roodbruin'
-      ])),
+        'roodbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x45,
-      0x37,
-      0x29,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x45,
+    0x37,
+    0x29,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'sepia brown',
         'сепія коричневий',
         'sepiabraun',
         'brun sépia',
         'sepia',
         'marrone seppia',
-        'sepiabruin'
-      ])),
+        'sepiabruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x57,
-      0x33,
-      0x2b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x57,
+    0x33,
+    0x2b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'chestnut brown',
         'каштаново-коричневий',
         'kastanienbraun',
         'marron',
         'castaño',
         'marrone castagna',
-        'kastanjebruin'
-      ])),
+        'kastanjebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x48,
-      0x30,
-      0x26,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x48,
+    0x30,
+    0x26,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'mahogany brown',
         'махагон коричневий',
         'mahagonibraun',
         'brun acajou',
         'caoba',
         'marrone mogano',
-        'mahoniebruin'
-      ])),
+        'mahoniebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x42,
-      0x33,
-      0x2e,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x42,
+    0x33,
+    0x2e,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'chocolate brown',
         'шоколадно-коричневий',
         'schokoladenbraun',
         'brun chocolat',
         'chocolate',
         'marrone cioccolata',
-        'chocoladebruin'
-      ])),
+        'chocoladebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x3b,
-      0x37,
-      0x36,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x3b,
+    0x37,
+    0x36,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey brown',
         'сіро-коричневий',
         'graubraun',
         'brun gris',
         'pardo grisáceo',
         'marrone grigiastro',
-        'grijsbruin'
-      ])),
+        'grijsbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x20,
-      0x1f,
-      0x20,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x20,
+    0x1f,
+    0x20,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'black brown',
         'чорно-коричневий',
         'schwarzbraun',
         'brun noir',
         'pardo negruzco',
         'marrone nerastro',
-        'zwartbruin'
-      ])),
+        'zwartbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x96,
-      0x5d,
-      0x33,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x96,
+    0x5d,
+    0x33,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'orange brown',
         'помаранчево-коричневий',
         'orangebraun',
         'brun orangé',
         'pardo anaranjado',
         'marrone arancio',
-        'oranjebruin'
-      ])),
+        'oranjebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6f,
-      0x54,
-      0x3c,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6f,
+    0x54,
+    0x3c,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'beige brown',
         'бежево-коричневий',
         'beigebraun',
         'brun beige',
         'pardo beige',
         'marrone beige',
-        'beigebruin'
-      ])),
+        'beigebruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x6e,
-      0x5b,
-      0x4b,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x6e,
+    0x5b,
+    0x4b,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pale brown',
         'блідо-коричневий',
         'blassbraun',
         'brun pâle',
         'pardo pálido',
         'marrone pallido',
-        'bleekbruin'
-      ])),
+        'bleekbruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x4c,
-      0x3e,
-      0x30,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x4c,
+    0x3e,
+    0x30,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'terra brown',
         'теракотово-коричневий',
         'terrabraun',
         'brun terre',
         'marrón tierra',
         'marrone terra',
-        'terrabruin'
-      ])),
+        'terrabruin',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x76,
-      0x45,
-      0x37,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x76,
+    0x45,
+    0x37,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl copper',
         'перлино-мідний',
         'perlkupfer',
         'cuivre nacré',
         'cobre perlado',
         'rame perlato',
-        'parelmoer koper'
-      ])),
+        'parelmoer koper',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xe5,
-      0xe1,
-      0xd4,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xe5,
+    0xe1,
+    0xd4,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'cream',
         'кремовий',
         'cremeweiß',
         'blanc crème',
         'blanco crema',
         'bianco crema',
-        'crèmewit'
-      ])),
+        'crèmewit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xd4,
-      0xd5,
-      0xcd,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xd4,
+    0xd5,
+    0xcd,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey white',
         'сіро-білий',
         'grauweiß',
         'blanc gris',
         'blanco grisáceo',
         'bianco grigiastro',
-        'grijswit'
-      ])),
+        'grijswit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xeb,
-      0xec,
-      0xea,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xeb,
+    0xec,
+    0xea,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal white',
         'сигнальний білий',
         'signalweiß',
         'blanc de sécurité',
         'blanco señales',
         'bianco segnale',
-        'signaalwit'
-      ])),
+        'signaalwit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x2f,
-      0x31,
-      0x33,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x2f,
+    0x31,
+    0x33,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'signal black',
         'сигнальний чорний',
         'signalschwarz',
         'noir de sécurité',
         'negro señales',
         'nero segnale',
-        'signaalzwart'
-      ])),
+        'signaalzwart',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x13,
-      0x15,
-      0x16,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x13,
+    0x15,
+    0x16,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'jet black',
         'чорний',
         'tiefschwarz',
         'noir foncé',
         'negro intenso',
         'nero intenso',
-        'gitzwart'
-      ])),
+        'gitzwart',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x9a,
-      0x9d,
-      0x9d,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x9a,
+    0x9d,
+    0x9d,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'white aluminium',
         'алюмінієво-білий',
         'weißaluminium',
         'aluminium blanc',
         'aluminio blanco',
         'alluminio brillante',
-        'blank aluminiumkleurig'
-      ])),
+        'blank aluminiumkleurig',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x82,
-      0x82,
-      0x80,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x82,
+    0x82,
+    0x80,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'grey aluminium',
         'алюмінієво-сірий',
         'graualuminium',
         'aluminium gris',
         'aluminio gris',
         'alluminio grigiastro',
-        'grijs aluminiumkleurig'
-      ])),
+        'grijs aluminiumkleurig',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xef,
-      0xee,
-      0xe5,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xef,
+    0xee,
+    0xe5,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pure white',
         'чисто-білий',
         'reinweiß',
         'blanc pur',
         'blanco puro',
         'bianco puro',
-        'zuiver wit'
-      ])),
+        'zuiver wit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x25,
-      0x28,
-      0x2a,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x25,
+    0x28,
+    0x2a,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'graphite black',
         'графітно-чорний',
         'graphitschwarz',
         'noir graphite',
         'negro grafito',
         'nero grafite',
-        'grafietzwart'
-      ])),
+        'grafietzwart',
+      ],
+    ),
+  ),
   C.rgbNames(0xf2, 0xf1, 0xe1, Names.rays(['en'], ['cleanroom white'])),
   C.rgbNames(
-      0xef,
-      0xf0,
-      0xeb,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xef,
+    0xf0,
+    0xeb,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic white',
         'дорожній білий',
         'verkehrsweiß',
         'blanc signalisation',
         'blanco tráfico',
         'bianco traffico',
-        'verkeerswit'
-      ])),
+        'verkeerswit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x26,
-      0x26,
-      0x25,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x26,
+    0x26,
+    0x25,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'traffic black',
         'дорожній чорний',
         'verkehrsschwarz',
         'noir signalisation',
         'negro tráfico',
         'nero traffico',
-        'verkeerszwart'
-      ])),
+        'verkeerszwart',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0xc6,
-      0xcb,
-      0xc6,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0xc6,
+    0xcb,
+    0xc6,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'papyrus white',
         'папірусно-білий',
         'papyrusweiß',
         'blanc papyrus',
         'blanco papiro',
         'bianco papiro',
-        'papyruswit'
-      ])),
+        'papyruswit',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x81,
-      0x83,
-      0x82,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x81,
+    0x83,
+    0x82,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl light grey',
         'перлиновий світло-сірий',
         'perlhellgrau',
         'gris clair nacré',
         'gris claro perlado',
         'grigio chiaro perlato',
-        'parelmoer lichtgrijs'
-      ])),
+        'parelmoer lichtgrijs',
+      ],
+    ),
+  ),
   C.rgbNames(
-      0x76,
-      0x77,
-      0x79,
-      Names.rays([
-        'en',
-        'uk',
-        'de',
-        'fr',
-        'es',
-        'it',
-        'nl'
-      ], [
+    0x76,
+    0x77,
+    0x79,
+    Names.rays(
+      ['en', 'uk', 'de', 'fr', 'es', 'it', 'nl'],
+      [
         'pearl dark grey',
         'перлиновий темно-сірий',
         'perldunkelgrau',
         'gris fonçé nacré',
         'gris oscuro perlado',
         'grigio scuro perlato',
-        'parelmoer donkergrijs'
-      ])),
+        'parelmoer donkergrijs',
+      ],
+    ),
+  ),
   C.rgbNames(0xe4, 0xe7, 0xe6, Names.rays(['en'], ['ral 110-1'])),
   C.rgbNames(0xdc, 0xdd, 0xd6, Names.rays(['en'], ['ral 110-2'])),
   C.rgbNames(0xc5, 0xc6, 0xbe, Names.rays(['en'], ['ral 110-3'])),

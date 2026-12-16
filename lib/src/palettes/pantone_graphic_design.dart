@@ -6,7 +6,8 @@ typedef C = RgbInt8Color;
 final pantoneGraphicDesignPalette = UniPalette(
   _pantoneGraphicDesignColors,
   name: 'Pantone Graphic Design',
-  license: 'PANTONE® and related trademarks are the property of Pantone LLC'
+  license:
+      'PANTONE® and related trademarks are the property of Pantone LLC'
       ' (https://pantone.com), a division of X-Rite, a Danaher company.',
   source: 'https://numerosamente.it/pantone-list',
 );

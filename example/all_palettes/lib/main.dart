@@ -12,37 +12,30 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        home: Scaffold(
-          appBar: AppBar(
-            title: const Center(
-              child: Text('AllPalettes'),
-            ),
-          ),
-          body: SingleChildScrollView(
-            child: Wrap(
-              alignment: WrapAlignment.center,
-              children: [note, ...glasses],
-            ),
-          ),
+    home: Scaffold(
+      appBar: AppBar(title: const Center(child: Text('AllPalettes'))),
+      body: SingleChildScrollView(
+        child: Wrap(
+          alignment: WrapAlignment.center,
+          children: [note, ...glasses],
         ),
-        debugShowCheckedModeBanner: false,
-      );
+      ),
+    ),
+    debugShowCheckedModeBanner: false,
+  );
 
   Widget get note => Text(
-        'The palette contains ${palette.count} colors.',
-        textScaler: const TextScaler.linear(1.5),
-      );
+    'The palette contains ${palette.count} colors.',
+    textScaler: const TextScaler.linear(1.5),
+  );
 
   List<Widget> get glasses => [
-        for (final color in palette.list..sort()) Glass(color.rgbInt8Color),
-      ];
+    for (final color in palette.list..sort()) Glass(color.rgbInt8Color),
+  ];
 }
 
 class Glass extends StatelessWidget {
-  const Glass(
-    this.color, {
-    super.key,
-  });
+  const Glass(this.color, {super.key});
 
   final RgbInt8Color color;
 
@@ -61,11 +54,7 @@ class Glass extends StatelessWidget {
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(12),
           boxShadow: [
-            BoxShadow(
-              color: c,
-              offset: const Offset(0, 2),
-              blurRadius: 1,
-            )
+            BoxShadow(color: c, offset: const Offset(0, 2), blurRadius: 1),
           ],
           gradient: LinearGradient(
             begin: Alignment.topLeft,
