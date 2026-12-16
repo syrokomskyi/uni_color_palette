@@ -15,18 +15,18 @@ topics:
 # You can calculate the number version code by this formula:
 #   code = m[A]jor * 100 * 100 + m[I]nor * 100 + [P]atch
 # Otherwise: +AAIIPP
-version: 1.0.0
+version: 1.1.0
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ">=3.14.0 <4.0.0"
 
 dependencies:
-  uni_color_model: ^1.0.0
+  uni_color_model: ^1.1.0
   #path: ../uni_color_model
 
 dev_dependencies:
   lints: ^6.1.0
-  test: ^1.25.2
+  test: ^1.34.0
 
 screenshots:
   - description: "UniColorPalette demo"
