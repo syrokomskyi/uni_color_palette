@@ -2,7 +2,7 @@ name: uni_color_palette
 description: >-
   The set of amazing color palettes with links to original sources:
   Pantone, RAL, Zeplin, Commodore 64, etc.
-repository: https://github.com/signmotion/uni_color_palette
+repository: https://github.com/syrokomskyi/uni_color_palette
 topics:
   - palette
   - color
@@ -21,7 +21,7 @@ environment:
   sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  uni_color_model: ">=0.2.0 <2.0.0"
+  uni_color_model: ^1.0.0
   #path: ../uni_color_model
 
 dev_dependencies:

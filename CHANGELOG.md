@@ -10,7 +10,8 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 - Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
 - Mechanically advanced the example artifacts to 1.0.0 as part of the same fleet-wide reset.
-- Widened the `uni_color_model` constraint to accept both the previously published 0.x line and the 1.x stabilization line.
+- Narrowed the `uni_color_model` constraint to the 1.x stabilization line for publication because the dependency API is re-exported.
+- Corrected repository and documentation links to the current GitHub namespace and `warpgogol.com` publisher.
 - Corrected the fleet-internal dependency constraint form so package resolution reads it as a version constraint rather than a nested empty mapping.
 
 ### CI/Infra
